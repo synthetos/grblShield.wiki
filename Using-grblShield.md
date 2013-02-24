@@ -2,7 +2,7 @@
 
 Precautions
 -----------
-[microstepping](#microstepping)
+[link micro](#microstepping)
 Please observe the following precautions when using grblShield or any
 other Arduino or CNC electronics
 
@@ -187,7 +187,7 @@ between the shield and the arduino.
 
 Or both.
 
-<a id="mircostepping">Microstepping</a>
+<a id="microstepping"></a>Microstepping
 -------------
 The microstepping setting shipped from Synthetos is all set to 8x (unless you got a "Shapeokomod" added on to your order), which is the maximum resolution the drivers support. Note: See spec sheet for the [TI DRV 8818 Spec Sheet](http://www.ti.com/product/drv8818?DCMP=hpa_motor_drv8818&HQS=drv8818-pr) for more information.
 
