@@ -4,6 +4,6 @@ Welcome to the grblShield wiki!
 
 [Getting grblShield](https://www.synthetos.com/webstore/index.php/assembled-electronics/grblshield-grbl-arduino-diy-cnc-shield.html) - Here you can purchase grblShield or a grblShield bundle (grblShield with an preloaded Arduino) 
 
-[Projects Using grblShield](https://github.com/synthetos/grblShield/wiki/Projects-Using-grblShield)
+[Projects Using grblShield](https://github.com/synthetos/grblShield/wiki/Projects-Using-grblShield) - A collection of links from customers using grblShield in their projects.
 
 [Troubleshooting grblShield](https://github.com/synthetos/grblShield/wiki/Troubleshooting) - If your having problems bud I feel bad for you... Lets start here.
