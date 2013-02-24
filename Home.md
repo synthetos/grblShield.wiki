@@ -1,3 +1,5 @@
+[grblShield v4](http://farm9.staticflickr.com/8386/8503354005_3c79e4de6f_n.jpg)
+
 Welcome to the grblShield wiki!
 
 [What is grblShield?](https://github.com/synthetos/grblShield/wiki/What-is-grblShield%3F) - A description of what the grblShield is and what it does!
