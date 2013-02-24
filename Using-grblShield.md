@@ -189,7 +189,7 @@ Or both.
 
 Microstepping
 -------------
-The microstepping setting shipped from Synthetos is all set to 8x (unless you got a "Shapeokomod" added on to your order) set to 8x, which is the maximum resolution the drivers support. Note: See spec sheet for the [TI DRV8818 drivers][]
+The microstepping setting shipped from Synthetos is all set to 8x (unless you got a "Shapeokomod" added on to your order), which is the maximum resolution the drivers support. Note: See spec sheet for the [TI DRV 8818 Spec Sheet](http://www.ti.com/product/drv8818?DCMP=hpa_motor_drv8818&HQS=drv8818-pr) for more information.
 
 If you want to change the the jumper settings you need to add or remove standard .100 jumpers to 4 pin male headers.  See Image Below: 
 ![grblShield v4](http://farm9.staticflickr.com/8377/8503698945_d83b32774e.jpg)
@@ -199,30 +199,12 @@ The image above does not show 8x micro stepping configuration.  However, if you 
 Streaming Gcode to grbl
 -----------------------
 
-Grbl wants to see gcode fed to t over the USB serial port one line at a
-time. It like to synchronize on the "ok" prompt. Here are a couple of
-good scripts that do this:
+Grbl wants to see gcode fed to it over the USB serial port one line at a time. It like to synchronize on the "ok" prompt. The officially supported software for doing this is gcodeSender.
 
-[Some python scripts included in the grbl distribution][] You may need
-to edit the USB port to agree with what you have. Also, this works fine
-from a terminal but not as well from the Idle Python IDE.
-
-An alternate: [github.com/damellis/gctrl][] 
+You can download gcodeSender [here.](https://github.com/OttoHermansson/GcodeSender/downloads)
 
 Use and Enjoy!
 --------------
-
-  [Some python scripts included in the grbl distribution]: https://github.com/grbl/grbl/tree/master/script
-  [github.com/damellis/gctrl]: https://github.com/damellis/gctrl
-
 Have fun with your grblShield.
 
- The info above should have given you enough information to get going.  However if you find yourself stuck and need further assistance, have feature ideas or requests, or just want to comment, please feel free to
-go to the [forums][].
-
-More information is also available at [the grblshsield reference page][], and the [FAQ ][].
-
-
-  [forums]: http://www.synthetos.com/forums/forum.php?id=9
-  [the grblshsield reference page]: https://www.synthetos.com/wiki/index.php?title=GrblShield_References
-  [FAQ ]: GrblShield-FAQ "wikilink"
+The info above should have given you enough information to get going.  However if you find yourself stuck and need further assistance, have feature ideas or requests, or just want to comment, please feel free to go to the [forums](https://www.synthetos.com/forum/grblshield-2/).
