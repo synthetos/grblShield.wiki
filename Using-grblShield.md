@@ -1,5 +1,4 @@
 ![grblShield v4](http://farm9.staticflickr.com/8386/8503354005_3c79e4de6f.jpg)
-[right][]
 
 Precautions
 -----------
@@ -94,15 +93,11 @@ operation if that's what your mains are.\
 Wiring the Motors
 -----------------
 
-The stepper connectors are wired to the Reprap/Makerbot standard. If you
+The stepper connectors are wired to the Reprap standard. If you
 have motors already wired this way they should be plug compatible.\
 If for some reason your motors run backwards this can be corrected
 re-pinning the motor connectors or using the grbl DIRECTION polarity -
 see grbl settings.\
-
-### Synthetos Connector Kit
-The easiest way to connect your stepper motors to grblshield is to use
-the [Synthetos Stepper Motor Connector Pack][].\
 
 ### Find the Coil Pairs
 
@@ -121,8 +116,6 @@ grblshield).
 You can find which wires are paired by using an ohmmeter. Most NEMA17
 and NEMA23 motors will show a pair resistance of from about 2 to 20
 ohms. Find which wire pairs show the resistance.
-
-  [Synthetos Stepper Motor Connector Pack]: https://www.synthetos.com/webstore/index.php/stepper-motor-connector-pack.html
 
 Unipolars motors (6 wire) are a bit more complicated, but not much. Use
 an ohmmeter to find the resistance across the outer pair. The resistance
@@ -234,34 +227,15 @@ between the shield and the arduino.\
 
 Microstepping
 -------------
-Microstepping is "factory" set to 8x, which is the maximum resolution
-the drivers support. Note: See spec sheet for the [TI DRV8811
+The microstepping setting shipped from Synthetos is all set to 8x (unless you got a "Shapeokomod" added on to your order) set to 8x, which is the maximum resolution
+the drivers support. Note: See spec sheet for the [TI DRV8818
 drivers][]\
- If you want to change the factory setting you need to move resistors
-around (how cheap can you get!) Look for the 4.7k resistors at the upper
-left hand corner of the board (with the motor connectors facing
-right). Configs are:\
+ If you want to change the the jumper settings you need to add standard .100 jumpers to 4 pin male headers.  See 
 
-  [TI DRV8811 drivers]: http://focus.ti.com/lit/ds/symlink/drv8811.pdf
-**Version 2 grblshield (and beyond)**
+![grblShield v4](http://farm9.staticflickr.com/8377/8503698945_d83b32774e.jpg)
 
-  ------------ ---- ---- ---- ----
-   Microsteps   R2   R3   R4   R5
-       8x       Y    Y    -    -
-       4x       Y    -    -    Y
-       2x       -    Y    Y    -
-       1x       -    -    Y    Y
-  ------------ ---- ---- ---- ----
-**Version 1 grblshield**
 
-  ------------ ----- ----- ----- -----
-   Microsteps   R16   R17   R18   R19
-       8x        Y     Y     -     -
-       4x        Y     -     -     Y
-       2x        -     Y     Y     -
-       1x        -     -     Y     Y
-  ------------ ----- ----- ----- -----
-
+  
 Streaming Gcode to grbl
 -----------------------
 
@@ -290,13 +264,9 @@ Have fun with your grblShield.\
 feature ideas or requests, or just want to comment, please feel free to
 go to the [forums][].\
  More information is also available at [the grblshsield reference
-page][], and the [FAQ ][].\
-\
-\
-\
- Back to [grblShield Home][]
+page][], and the [FAQ ][].
+
 
   [forums]: http://www.synthetos.com/forums/forum.php?id=9
   [the grblshsield reference page]: https://www.synthetos.com/wiki/index.php?title=GrblShield_References
   [FAQ ]: GrblShield-FAQ "wikilink"
-  [grblShield Home]: Projects:grblShield "wikilink"
