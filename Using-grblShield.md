@@ -2,7 +2,6 @@
 
 Precautions
 -----------
-[link micro](#microstepping)
 Please observe the following precautions when using grblShield or any
 other Arduino or CNC electronics
 
