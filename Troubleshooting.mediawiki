@@ -74,7 +74,7 @@ These are indications of thermal shutdown. The TI stepper driver chips used on t
 
 == Motors turn, but drop steps (grinding noise), stop and start, stall, cut out, or other motion problems occur  ==
 
-If the motors are running but drop steps or otherwise do not run reliably when under load there are a number of possible issues. These are listed in "root cause" order (more or less). Earlier items should be verified first or the later items can only compensate for problems in the earlier items. Otherwise you might be able to get the machine to work for you but it won't be optimally tuned. Some of these topics are also covered in&nbsp;[https://github.com/synthetos/grblShield/wiki/Projects-Using-grblShield Using grblshield] &nbsp;<br><br> '''1. Problems in the mechanical system''' If one or more axes has too much friction or resistance to motion then the motors may not run reliably at high speeds or under load. Steppers lose torque as the speed goes up, so some symptoms show up as the speed increases. <br> 
+If the motors are running but drop steps or otherwise do not run reliably when under load there are a number of possible issues. These are listed in "root cause" order (more or less). Earlier items should be verified first or the later items can only compensate for problems in the earlier items. Otherwise you might be able to get the machine to work for you but it won't be optimally tuned. Some of these topics are also covered in&nbsp;[https://github.com/synthetos/grblShield/wiki/Using-grblShield Using grblshield] &nbsp;<br><br> '''1. Problems in the mechanical system''' If one or more axes has too much friction or resistance to motion then the motors may not run reliably at high speeds or under load. Steppers lose torque as the speed goes up, so some symptoms show up as the speed increases. <br> 
 
 {| width="98%" border="1" align="left" cellpadding="1" cellspacing="1"
 |-
@@ -117,7 +117,7 @@ If the motors are running but drop steps or otherwise do not run reliably when u
 | Grblshield will drive up to 2.5 amps per winding. For motors that draw more than 2.0 amps per winding we recommend heatsinking the chips and blowing air across the heatsinks. Fan cooling helps a lot.<br>
 |-
 | Microsteps set too high<br> 
-| If you have the microsteps set to 8 (factory default value) you may get more power by dropping to a lower value. See&nbsp;[https://github.com/synthetos/grblShield/wiki/Projects-Using-grblShield Using grblshield]
+| If you have the microsteps set to 8 (factory default value) you may get more power by dropping to a lower value. See&nbsp;[https://github.com/synthetos/grblShield/wiki/Using-grblShield#wiki-microstepping Using grblshield Microstepping]
 |-
 | Power supply is insufficient<br> 
 | If you draw too much current some power supplies will simply offer less; others will throw their internal circuit breaker. You may be experiencing either case. Use smaller motors or a bigger power supply.
