@@ -98,5 +98,3 @@ This is the most "involved" way to load grbl onto your Arduino, but also the mos
 *Requires the purchase of an [http://www.mouser.com/Search/ProductDetail.aspx?qs=sGAEpiMZZMsaJrqdZ%252b6EWyua%252bG%2FwcOQP26MNKN%252bCIDE%3D AVRISP mkII]. ($33.75) 
 *YOU have to walk through the loading steps to load grbl. 
 *If you click any wrong settings in AVR Studio (fuse sections) you can brick your Arduino.'''<br>'''
-
-<br> <br> Back to [[Projects:grblShield|grblShield Home]]
