@@ -187,8 +187,9 @@ between the shield and the arduino.
 
 Or both.
 
-Microstepping
+<a id="mircostepping"></a>Microstepping
 -------------
+[microstepping](#microstepping)
 The microstepping setting shipped from Synthetos is all set to 8x (unless you got a "Shapeokomod" added on to your order), which is the maximum resolution the drivers support. Note: See spec sheet for the [TI DRV 8818 Spec Sheet](http://www.ti.com/product/drv8818?DCMP=hpa_motor_drv8818&HQS=drv8818-pr) for more information.
 
 If you want to change the the jumper settings you need to add or remove standard .100 jumpers to 4 pin male headers.  See Image Below: 
