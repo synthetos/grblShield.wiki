@@ -84,7 +84,7 @@ This is not as easy as Method 1. &nbsp;However its the next best solution for in
 
 This is the most "involved" way to load grbl onto your Arduino, but also the most flexible. This method requires that you have access to a Windows based machine (or a Windows VM), download AVR Studio 4 and have access to an AVRISPMKII programmer. If any of the above mentioned requirements seem unknown to you you might want to use method 1 or 2 instead. &nbsp; 
 
-''Method 3 instructions can be found here:'' [http://www.synthetos.com/wiki/index.php?title=GrblShield-Loading-Method3|Loading grbl with AVRstudio4]. 
+''Method 3 instructions can be found:'' [http://www.synthetos.com/wiki/index.php?title=GrblShield-Loading-Method3 here]. 
 
 '''PROS: &nbsp;''' 
 
