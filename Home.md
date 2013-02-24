@@ -6,4 +6,4 @@ Welcome to the grblShield wiki!
 
 [Projects Using grblShield](https://github.com/synthetos/grblShield/wiki/Projects-Using-grblShield)
 
-[Troubleshooting grblShield](https://github.com/synthetos/grblShield/wiki/Troubleshooting) - If your having problems bud I feel bad for you son... Lets start here.
+[Troubleshooting grblShield](https://github.com/synthetos/grblShield/wiki/Troubleshooting) - If your having problems bud I feel bad for you... Lets start here.
