@@ -1,5 +1,4 @@
 ![grblShield v4](http://farm9.staticflickr.com/8386/8503354005_3c79e4de6f.jpg)
-[micro](#microstepping)
 Precautions
 -----------
 Please observe the following precautions when using grblShield or any
