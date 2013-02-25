@@ -11,7 +11,7 @@ other Arduino or CNC electronics
     WORKING**
 3.  **NEVER PLUG OR UNPLUG COMPONENTS WHEN THEY ARE POWERED.**
 
--   ...and remember to disconnect the USB plug from USB powered
+* ...and remember to disconnect the USB plug from USB powered
     Arduinos.
 
 Connecting Power and Power Supply Requirements
