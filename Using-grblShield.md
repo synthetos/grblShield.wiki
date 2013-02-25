@@ -20,8 +20,8 @@ Having warned that now twice, Here's what to do.
 **STEP 1: Verify you have adequate power supplies**
 
 * GrblShield uses the Arduino's power supply for the digital logic so it only requires motor power to be provided. You can power the Arduino from its DC input connector, or more commonly we just power it from the USB port, i.e. no DC power supply.
-* Motor power may be from +12 VDC to +30 VDC. We recommend using a 24 volt supply for better motor performance. The motors are more snappy, have more torque at speed, and (ironically) run cooler than with a 12v supply. Also, many 24 volt supplies have an output adjustment potentiometer that lets you go up as high as 30v. [See notes 1 and 2]
-* Your power supply must have adequate current to drive the total number of motors in your setup. Most NEMA17's take 1-2 amps (per winding), NEMA23's take 2 amps or more. The stepper drivers can source up to 2.5 amps per winding (with cooling). Since not all windings are energized at the same time so a 4 amp supply is sufficient for NEMA17s, where 6 or more is recommended for NEMA23s - up to about 15 amps for heavier applications.  so 2 windings per motor X 3 axes means an upper limit of 15 amps may be required, but most setups don't need this much. At higher current levels cooling becomes the biggest issue. See Cooling section.
+* Motor power may be from +12 VDC to +30 VDC. We recommend using a 24 volt supply for better motor performance. The motors are more snappy, have more torque at speed, and (ironically) run cooler than with a 12v supply. Also, many 24 volt supplies have an output adjustment potentiometer that lets you go up as high as 30v. [See Notes]
+* Your power supply must have adequate current to drive the total number of motors in your setup. Most NEMA17's take 1-2 amps (per winding), NEMA23's take 2 amps or more. The stepper drivers can source up to 2.5 amps per winding (with cooling). Since not all windings are energized at the same time so a 4 amp supply is sufficient for NEMA17s, where 6 or more is recommended for NEMA23s - up to about 15 amps for heavier applications. At higher current levels cooling becomes the biggest issue. See Cooling section.
 
 **STEP2: Verify voltage and polarity - twice**
 * Verify the voltage and polarity with a voltmeter before wiring the power lines to the board. In a standard ATX power supply ground will be black and +12v will be yellow. But ALWAYS double check any voltage and polarity before connecting and powering the board (as we have seen this violated by some supplies). Also, if you are using an ATX (PC) power supply you should check that you have modded it correctly for use as a general power supply. There are zillions of articles on the web about how to do this. Better yet, get a 24v supply.
@@ -39,9 +39,7 @@ If it does not, verify that your power supply is delivering the correct voltage 
 * Now you are ready to power up the entire unit.
 
 **Notes**
-[1] The stepper driver chips will take up to 38 volts DC but the motor capacitors are only rated to 35 VDC. 50 volt capacitors in the same SMD footprint are available and can be retrofitted for 36v operation, but increase the cost of the board significantly, so we didn't use them.
-
-[2] We love this power supply: Meanwell NES-350-24 --> 24 VDC 14.6A 350W Regulated Switching Power Supply. Can be had for about $50 on eBay and Amazon. There's also a 6 amp little brother for about half that. Don't forget to flip the switch on the side of the supply for 115 volt operation if that's what your mains are.
+We love this power supply: Meanwell NES-350-24 --> 24 VDC 14.6A 350W Regulated Switching Power Supply. Can be had for about $50 on eBay and Amazon. There's also a 6 amp little brother for about half that. Don't forget to flip the switch on the side of the supply for 115 volt operation if that's what your mains are.
 
 
 Wiring the Motors
