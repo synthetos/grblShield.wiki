@@ -24,27 +24,19 @@ Having warned that now twice, Here's what to do.
 * Your power supply must have adequate current to drive the total number of motors in your setup. Most NEMA17's take 1-2 amps (per winding), NEMA23's take 2 amps or more. The stepper drivers can source up to 2.5 amps per winding (with cooling). Since not all windings are energized at the same time so a 4 amp supply is sufficient for NEMA17s, where 6 or more is recommended for NEMA23s - up to about 15 amps for heavier applications.  so 2 windings per motor X 3 axes means an upper limit of 15 amps may be required, but most setups don't need this much. At higher current levels cooling becomes the biggest issue. See Cooling section.
 
 **STEP2: Verify voltage and polarity - twice**
--   Verify the voltage and polarity with a voltmeter before wiring the
-    power lines to the board. In a standard ATX power supply ground will
-    be black and +12v will be yellow. But ALWAYS double check any
-    voltage and polarity before connecting and powering the board (as we
-    have seen this violated by some supplies). Also, if you are using an
-    ATX (PC) power supply you should check that you have modded it
-    correctly for use as a general power supply. There are zillions of
-    articles on the web about how to do this. Better yet, get a 24v
-    supply.
--   Connect the power supply ground to the GND terminal and the positive
-    voltage to the + terminal. *(FYI: The motor ground will be connected
-    to the Arduino ground at the GND terminal in a single-point
-    ground).*
--   Double check your connections before applying power.
+* Verify the voltage and polarity with a voltmeter before wiring the power lines to the board. In a standard ATX power supply ground will be black and +12v will be yellow. But ALWAYS double check any voltage and polarity before connecting and powering the board (as we have seen this violated by some supplies). Also, if you are using an ATX (PC) power supply you should check that you have modded it correctly for use as a general power supply. There are zillions of articles on the web about how to do this. Better yet, get a 24v supply.
+* Connect the power supply ground to the GND terminal and the positive voltage to the + terminal. **(FYI: The motor ground will be connected to the Arduino ground at the GND terminal in a single-point ground)*U*
+* Double check your connections before applying power.
 
-**STEP2: Power up the Board**
--   Before you plug the grblshield board onto the Arduino - apply power
-    to the grblshield.
--   The BLUE power LED should light.
+**STEP3: Power up the grblShield**
+* Before you plug the grblshield board onto the Arduino - apply power to the grblshield.
+* The BLUE power LED should light.
 
 If it does not, verify that your power supply is delivering the correct voltage and polarity, and that you have not mis-wired the board.  If you have damaged the board contact us about replacement for a re-work charge. All boards are fully tested before shipping.  Remember to disconnect board and Arduino power before plugging onto the Arduino.
+
+**STEP4: Power down the grblShield and connect to the Arduino**
+* Plug the grblShield onto an Arduino. Remove all power and the USB connector before you do this. Be sure no pins are broken or sticking out.
+* Now you are ready to power up the entire unit.
 
 **Notes**
 [1] The stepper driver chips will take up to 38 volts DC but the motor capacitors are only rated to 35 VDC. 50 volt capacitors in the same SMD footprint are available and can be retrofitted for 36v operation, but increase the cost of the board significantly, so we didn't use them.
