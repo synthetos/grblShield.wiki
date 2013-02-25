@@ -4,15 +4,12 @@ Precautions
 Please observe the following precautions when using grblShield or any
 other Arduino or CNC electronics
 
-1.  **CAREFULLY OBSERVE VOLTAGE AND POLARITIES. DO NOT CONNECT THE POWER
-    BACKWARDS.**
+1.  **CAREFULLY OBSERVE VOLTAGE AND POLARITIES. DO NOT CONNECT THE POWER BACKWARDS.**
 2.  **DO NOT FORCE THE CURRENT SETTING POTENTIOMETERS BEYOND THEIR 270
-    DEGREE ROTATION LIMIT. THEY WILL BREAK AND THAT AXIS WILL STOP
-    WORKING**
+    DEGREE ROTATION LIMIT. THEY WILL BREAK AND THAT AXIS WILL STOP WORKING**
 3.  **NEVER PLUG OR UNPLUG COMPONENTS WHEN THEY ARE POWERED.**
 
-* ...and remember to disconnect the USB plug from USB powered
-    Arduinos.
+...and remember to disconnect the USB plug from USB powered Arduinos.
 
 Connecting Power and Power Supply Requirements
 ----------------------------------------------
@@ -22,29 +19,9 @@ Having warned that now twice, Here's what to do.
 
 **STEP 1: Verify you have adequate power supplies**
 
--   GrblShield uses the Arduino's power supply for the digital logic so
-    it only requires motor power to be provided. You can power the
-    Arduino from its DC input connector, or more commonly we just power
-    it from the USB port, i.e. no DC power supply. *Note: grblshield v1
-    uses 3.3v from the Arduino, grblshields v2 and v3 use 5v from the
-    Arduino. This means really old (serial) Arduinos that do not provide
-    3.3v will not work with the grblShield v1's.*
--   Motor power may be from +12 VDC to +30 VDC. We recommend using a 24
-    volt supply for better motor performance. The motors are more
-    snappy, have more torque at speed, and (ironically) run cooler than
-    with a 12v supply. Also, many 24 volt supplies have an output
-    adjustment potentiometer that lets you go up as high as 30v. [See
-    notes 1 and 2]
--   Your power supply must have adequate current to drive the total
-    number of motors in your setup. Most NEMA17's take 1-2 amps per
-    winding, NEMA23's take 2.5 amps or more. The stepper drivers can
-    source up to 2.5 amps per winding (with heatsinks and cooling), so 2
-    windings per motor X 3 axes means an upper limit of 15 amps may be
-    required, but most setups don't need this much. Most NEMA17 / NEMA23
-    setups we have seen will work with significantly smaller power
-    supplies. A rule of thumb for NEMA17's is at least 4.5 amps for a 3
-    motor setup, NEMA23's at least 6. At higher current levels cooling
-    becomes the biggest issue. See Cooling section.
+* GrblShield uses the Arduino's power supply for the digital logic so it only requires motor power to be provided. You can power the Arduino from its DC input connector, or more commonly we just power it from the USB port, i.e. no DC power supply.
+* Motor power may be from +12 VDC to +30 VDC. We recommend using a 24 volt supply for better motor performance. The motors are more snappy, have more torque at speed, and (ironically) run cooler than with a 12v supply. Also, many 24 volt supplies have an output adjustment potentiometer that lets you go up as high as 30v. [See notes 1 and 2]
+* Your power supply must have adequate current to drive the total number of motors in your setup. Most NEMA17's take 1-2 amps (per winding), NEMA23's take 2 amps or more. The stepper drivers can source up to 2.5 amps per winding (with cooling). Since not all windings are energized at the same time so a 4 amp supply is sufficient for NEMA17s, where 6 or more is recommended for NEMA23s - up to about 15 amps for heavier applications.  so 2 windings per motor X 3 axes means an upper limit of 15 amps may be required, but most setups don't need this much. At higher current levels cooling becomes the biggest issue. See Cooling section.
 
 **STEP2: Verify voltage and polarity - twice**
 -   Verify the voltage and polarity with a voltmeter before wiring the
