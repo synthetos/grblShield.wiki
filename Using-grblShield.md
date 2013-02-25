@@ -135,7 +135,7 @@ POWERED.**
 grbl Settings
 -------------
 
-Please go here for [Guidance on grbl Settings][].
+Please go here for guidance on [grbl 0.8 Settings](https://github.com/grbl/grbl/wiki/Configuring-Grbl-v0.8)
 
 Setting Motor Current
 ---------------------
@@ -144,7 +144,6 @@ Motor current for each axis is adjusted with the 3mm trimpot next to
 that axis.
  Clockwise increases current, counter-clockwise decreases current.
 
-  [Guidance on grbl 0.8 Settings](https://github.com/grbl/grbl/wiki/Configuring-Grbl-v0.8)
 **Do not over-torque these pots - they are tiny and gentle and will
 break. The pots have 270 degrees of rotation.**
 
