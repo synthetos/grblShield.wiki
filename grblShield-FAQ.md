@@ -6,8 +6,7 @@ Most of these questions here are about whether or not grblShield will work for a
 * [Using grblShield](https://github.com/synthetos/grblShield/wiki/Using-grblShield) - A guide to setting up and using your grblShield.<br>
 * [Troubleshooting grblShield](https://github.com/synthetos/grblShield/wiki/Troubleshooting) - If you're having problems please start here
 
-**Table of Contents**
-
+## Table of Contents
 * [What Arduinos will grbl / grblShield work with?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-arduinos)
 * [How do I connect endstops for grbl?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-endstops)
 
