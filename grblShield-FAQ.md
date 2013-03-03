@@ -8,34 +8,42 @@ Most of these questions here are about whether or not grblShield will work for a
 
 ## Table of Contents
 * [What Arduinos will grbl / grblShield work with?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-arduinos)
-* [What size motors can it drive, and what do you mean by "2.5 amps per winding"?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-)
-* [Can I drive 2 motors with the Y (or some other) axis?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-)
-* [What voltage and how big a power supply is needed?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-)
-* [Why only 8x microstepping? Isn't 16 or 32 better?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-)
-* [How about cooling - do I need heatsinks and/or a fan?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-)
-* [What version of grbl should I be running?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-)
-* [How do I get grbl onto the Arduino?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-)
-* [How do I set up grbl/grblShield for my Shapeoko?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-)
+* [What size motors can it drive, and what do you mean by "2.5 amps per winding"?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-motors)
+* [Can I drive 2 motors with the Y (or some other) axis?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-2motors)
+* [What voltage and how big a power supply is needed?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-powersupply)
+* [Why only 8x microstepping? Isn't 16 or 32 better?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-microsteps)
+* [How about cooling - do I need heatsinks and/or a fan?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-cooling)
+* [What version of grbl should I be running?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-grblversion)
+* [How do I get grbl onto the Arduino?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-flashing)
+* [How do I set up grbl/grblShield for my Shapeoko?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-shapeoko)
 * [How do I connect endstops for grbl?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-endstops)
 
 # grblShield FAQ
 <a id="arduinos"></a>
 ### What Arduinos will grbl / grblShield work with?
 
+<a id="motors"></a>
 ### What size motors can it drive, and what do you mean by "2.5 amps per winding"?
 
+<a id="2motors"></a>
 ### Can I drive 2 motors with the Y (or some other) axis?
 
+<a id="powersupply"></a>
 ### What voltage and how big a power supply is needed?
 
+<a id="microstepping"></a>
 ### Why only 8x microstepping? Isn't 16 or 32 better?
 
+<a id="cooling"></a>
 ### How about cooling - do I need heatsinks and/or a fan?
 
+<a id="grblversion"></a>
 ### What version of grbl should I be running?
 
+<a id="flashing"></a>
 ### How do I get grbl onto the Arduino?
 
+<a id="shapeoko"></a>
 ### How do I set up grbl/grblShield for my Shapeoko?
 Your exact setup will vary depending on a few factors, but here are some good starting values taken from [this thread on the Shapeoko forum](http://www.shapeoko.com/forum/viewtopic.php?f=6&t=1220)
 <pre>
