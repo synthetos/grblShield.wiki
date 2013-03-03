@@ -1,22 +1,14 @@
 == Downloading grbl  ==
 
-The now official source grbl is here:&nbsp;[https://github.com/grbl/grbl/downloads github.com/grbl/grbl/downloads]<br>
-UPDATE: 7/1/12 - at the current time 0.7d is the official stable version, 0.8a is the experimental version. We like 0.8a and use it almost exclusively
-
-'''PLEASE BE AWARE THAT 0.6 AND EARLIER VERSIONS DO NOT WORK WITH GRBLSHIELD''' 
-
-'''PLEASE USE AN 0.7 OR LATER VERSION'''
+At the current time 0.8c is the official stable version.
+The grbl hex files and sources are available here:&nbsp;[https://github.com/grbl/grbl]<br>
+Look in the readme for the hex file.
 
 == Supported Arduinos  ==
 
-The Arduinos below are the ones that we have tested with grbl and grblshield and feel comfortable supporting. There may be others that work, and there definitely some that do not. If you go outside this list and find ones that do work please let us know and we'll add them. In general, all Arduinos that (1) use the atmega328p chip and (2) have the standard IO pinout should work, but please understand that we can't test or support all the Arduino variants out there. 
+Grbl + grblShield works on Arduinos running the atmega328p chip. That means it works on the Unos, the "newer" Duemilanove's with the 328 chips (not the 168s) and most Uno variants that use the standard Uno pinout configurations. We normally use standard Arduino Unos (SMT or 28-pin DIP variety), or the Seeeduino as in the grblShield Shapeoko bundle.
 
-Baords we have tested and know work 
-
-*Arduino Uno - all versions 
-*Arduino Duemilanove - running atmega328p chip (not a 168)
-
-Boards we know don't work 
+Grbl does not work on the old atmega168-based Arduinos, the Arduino Megas, or the ARM-based Dues. Some work is being done on grbl to make it will work on the Leonardo's but that's also not currently supported. Here are some boards we know won't work:
 
 *Arduino Mega - any version<br> 
 *Lilypad - non-standard IO pinout 
@@ -24,17 +16,12 @@ Boards we know don't work
 *Arduino Fio 
 *Any Arduino using an&nbsp;atmega168 chip - not enough room of the current grbl loads
 
-Boards we don't know about 
-
-*Arduino NG variants 
-*Arduino Extreme<br> 
-*Various open source and third party Arduinos
-
 == Getting grbl  ==
 
 There has been some confusion as to exactly how to to get grbl onto the Arduino hardware. There are a number of methods described in various places. We've tried many of them. Some work, some don't.&nbsp; 
 
-'''As of Dec 2011 the following are the methods we recommend for obtaining/programming a grbl onto the Arduino hardware.&nbsp;'''<br> There are three methods that Synthetos recommends and supports for getting grbl loaded onto your Arduino. While there are other ways to accomplish this task. These are the ONLY methods that we have found that work reliably enough to actually support.&nbsp;Any questions about other methods will be referred back to this list. 
+'''We recommend the following methods for obtaining/programming a grbl onto the Arduino hardware.&nbsp;'''<br> 
+While there are other ways to accomplish this task. These are the ONLY methods that we have found that work reliably enough to actually support.&nbsp;Any questions about other methods will be referred back to this list. 
 
 #Purchase a Pre-Loaded Arduino Uno with the lastest version of grbl loaded. 
 #Purchase a Pre-Loaded ATmega328p chip with the lastest verison of the grbl firmware. 
