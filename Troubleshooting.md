@@ -1,8 +1,8 @@
-This page contains various issues people have had getting their systems to work. Take heart, if you are here. Most problems are easy to solve and have been seen before. In the few cases where the grblshield has gotten damaged we have can do a quick replacement or some other remedy. <br>
+This page contains various issues people have had getting their systems to work. Take heart, if you are here. Most problems are easy to solve and have been seen before. In the few cases where the grblshield has gotten damaged we can do a quick replacement or find some other remedy.
 
-Please use the forum if this guide does not get you going. And remember, these are *systems* consisting of mechanical, electrical and software components of which grblshield is just one part. So looking up and down the stack is often very helpful.<br> 
+Please use the forum if this guide does not get you going. And remember, these are *systems* consisting of mechanical, electrical and software components of which grblshield is just one part. So looking up and down the stack is often very helpful.
 
-You may also want to visit the [grblShield FAQ](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ) if you questions are about whether grblShield will work in your application, what motor sizes are supported, how big a power supply do you need, and that sort of thing.<br>
+You may also want to visit the [grblShield FAQ](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ) if you questions are about whether grblShield will work in your application, what motor sizes are supported, how big a power supply do you need, and that sort of thing.
 
 When troubleshooting, please always bear the following precautions in mind: 
 
