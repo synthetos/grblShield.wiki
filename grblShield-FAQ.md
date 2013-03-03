@@ -31,7 +31,7 @@ Most of these questions here are about whether or not grblShield will work for a
 <a id="powersupply"></a>
 ### What voltage and how big a power supply is needed?
 
-<a id="microstepping"></a>
+<a id="microsteps"></a>
 ### Why only 8x microstepping? Isn't 16 or 32 better?
 
 <a id="cooling"></a>
