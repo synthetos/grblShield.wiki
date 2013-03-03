@@ -8,8 +8,8 @@ Most of these questions here are about whether or not grblShield will work for a
 
 **Table of Contents**
 
-* [What Arduinos will grbl / grblShield work with?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#arduinos)
-* [How do I connect endstops for grbl?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#endstops)
+* [What Arduinos will grbl / grblShield work with?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-arduinos)
+* [How do I connect endstops for grbl?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-endstops)
 
 # grblShield FAQ
 <a id="arduinos"></a>
