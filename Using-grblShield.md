@@ -1,6 +1,6 @@
 ![grblShield v4](http://farm9.staticflickr.com/8386/8503354005_3c79e4de6f.jpg)
-Precautions
------------
+
+## Precautions
 Please observe the following precautions when using grblShield or any
 other Arduino or CNC electronics
 
@@ -11,8 +11,8 @@ other Arduino or CNC electronics
 
 ...and remember to disconnect the USB plug from USB powered Arduinos.
 
-Connecting Power and Power Supply Requirements
-----------------------------------------------
+<a id="connectingpower"></a>
+## Connecting Power and Power Supply Requirements
 
 **Rule #1 - DO NOT CONNECT THE POWER BACKWARDS. YOU WILL BLOW OUT THE BOARD.**
 Having warned now twice, here's what to do.
@@ -24,28 +24,29 @@ Having warned now twice, here's what to do.
 * Voltage can be from +12 VDC to +30 VDC. We recommend using a 24 volt supply for better motor performance. The motors are more snappy, have more torque at speed, and (ironically) run cooler than with a 12v supply. Also, many 24 volt supplies have an output adjustment potentiometer that lets you go up as high as 30v. _[We love the Meanwell NES-350-24 (24 VDC @ 14.6 Amps). About $50 on eBay or Amazon. See the 6 amp little brother for somewhat less. Flip the switch on the side of the supply for 115 volt operation]_
 
 **STEP 2: Verify voltage and polarity - twice**
+
 * Verify the voltage and polarity with a voltmeter before wiring the power lines to the board. In a standard ATX power supply ground will be black and +12v will be yellow. But ALWAYS double check any voltage and polarity before connecting and powering the board (as we have seen this violated by some supplies). Also, if you are using an ATX (PC) power supply you should check that you have modded it correctly for use as a general power supply. There are zillions of articles on the web about how to do this. Better yet, get a 24v supply.
 * Connect the power supply ground to the GND terminal and the positive voltage to the + terminal. **(FYI: The motor ground will be connected to the Arduino ground at the GND terminal in a single-point ground)*U*
 * Double check your connections before applying power.
 
 **STEP 3: Power up the grblShield**
+
 * Before you plug the grblshield board onto the Arduino - apply power to the grblshield.
 * The BLUE power LED should light.
 
 If it does not, verify that your power supply is delivering the correct voltage and polarity, and that you have not mis-wired the board.  If you have damaged the board contact us about replacement for a re-work charge. All boards are fully tested before shipping.  Remember to disconnect board and Arduino power before plugging onto the Arduino.
 
 **STEP 4: Power down the grblShield and connect to the Arduino**
+
 * Plug the grblShield onto an Arduino. Remove all power and the USB connector before you do this. Be sure no pins are broken or sticking out.
 * Now you are ready to power up the entire unit.
 
 
-Wiring the Motors
------------------
-
+<a id="wiringmotors"></a>
+## Wiring the Motors
 The stepper connectors are wired to the Reprap standard. If you have motors already wired this way they should be plug compatible.  If for some reason your motors run backwards this can be corrected re-pinning the motor connectors or using the grbl DIRECTION polarity -see grbl settings.
 
 ### Find the Coil Pairs
-
 The first thing you need to do is make sure you know which wires are connected to the same coil.
 
 Bipolar motors have 4 wires (2 pairs), Unipolar motors typically have 6 wires (2 pairs with a center tap). You probably have one of these two types as they are the most common wiring. Some other motors have 5, or 8, or whatever. 8 wire motors are usually wired as 2 sets of bipolar windings (i.e. essentially 2 bipolars wired together). 5 wire motors are usually in a "star" configuration that has a common ground and cannot be driven by most drivers (including grblshield).
@@ -55,29 +56,19 @@ You can find which wires are paired by using an ohmmeter. Most NEMA17 and NEMA23
 Unipolars motors (6 wire) are a bit more complicated, but not much. Use an ohmmeter to find the resistance across the outer pair. The resistance between the center tap an an outer tap will be 1/2 the resistance between the outer taps. If you have a unipolar motor use the outer pair wires. Leave the center tap floating (be sure to tape it up so it doesn't short to anything).
 
 Wires are often color coded by convention. Common wire pairings are:
-
--   Green goes with Black. Yellow is often used for the center tap in a unipolar
--   Red goes with Blue. White is often used for the center tap in a unipolar 
+* Green goes with Black. Yellow is often used for the center tap in a unipolar
+* Red goes with Blue. White is often used for the center tap in a unipolar 
 
 Here's a shortcut to finding wire pairs for a bipolar (4 wire) motor.
 
-Spin your stepper motor with your fingers. Depending on the size /
-holding torque this could be easy or pretty hard. All you really want
-from this is to get a feel how the motor spins without any of the wires
-connected to each other. Now that you know how it "feels" (how hard it
-is to spin with your fingers) connect 2 wires together. Just pick 2. Try
-to spin the motor again. If it feels the same then more than likely
-these are NOT connected to the same coil. Disconnect these wires.
-Connect one of the other wires to one of the first wire pairs you tried.
-Try to spin the motors again. This should be much harder. If this is so,
-you have found your wire pairs. Tape these 2 together (not wired but
-just taped to group them). Tape the remaining 2 wires together as well.
+Spin your stepper motor with your fingers. Depending on the size / holding torque this could be easy or pretty hard. All you really want from this is to get a feel how the motor spins without any of the wires
+connected to each other. Now that you know how it "feels" (how hard it is to spin with your fingers) connect 2 wires together. Just pick 2. Try to spin the motor again. If it feels the same then more than likely 
+these are NOT connected to the same coil. Disconnect these wires. Connect one of the other wires to one of the first wire pairs you tried. Try to spin the motors again. This should be much harder. If this is so,
+you have found your wire pairs. Tape these 2 together (not wired but just taped to group them). Tape the remaining 2 wires together as well.
 
-Some more useful information on wiring steppers can be found here:
-<http://reprap.org/wiki/Stepper_motor>;
+Some more useful information on wiring steppers can be found here: <http://reprap.org/wiki/Stepper_motor>;
 
 ### Connector Pinouts
-
 Each of the 4 motors has an 0.156 four pin header wired as:
 -------- ----------------------
   Signal            Pin
