@@ -30,6 +30,11 @@ Most of these questions here are about whether or not grblShield will work for a
 
 <a id="powersupply"></a>
 ### What voltage and how big a power supply is needed?
+The power supply must have adequate current to drive the total number of motors in your setup. Most NEMA17's take 1-2 amps, NEMA23's take 2 amps or more. The stepper drivers can source up to 2.5 amps (with cooling). A 4.5 amp supply is sufficient for NEMA17s, where 6 or more is recommended for NEMA23s - up to about 15 amps for heavier applications. At higher current levels cooling becomes the biggest issue. 
+
+Voltage can be from +12 VDC to +30 VDC. We recommend using a 24 volt supply for better motor performance. The motors are more snappy, have more torque at speed, and (ironically) run cooler than with a 12v supply. Also, many 24 volt supplies have an output adjustment potentiometer that lets you go up as high as 30v. 
+
+_We love the Meanwell NES-350-24 (24 VDC @ 14.6 Amps). About $50 on eBay or Amazon. See the 6 amp little brother for somewhat less. Flip the switch on the side of the supply for 115 volt operation_.
 
 <a id="microsteps"></a>
 ### Why only 8x microstepping? Isn't 16 or 32 better?
