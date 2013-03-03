@@ -27,7 +27,7 @@ We recommend the following methods for obtaining/programming a grbl onto the Ard
 Each of these methods have their advantages / dis-advantages as described below. &nbsp;If none of the methods appeal to you to load grbl onto your Arduino you can see Contraptor's loading grbl instructions [http://www.contraptor.org/grbl-gcode-interpreter here]. &nbsp;However this is unsupported and will not be responded to if posted in the forums. 
 <br>
 
-== Method 1 - Purchase a Pre-Loaded Arduino from Synthetos.com  ==
+=== Method 1 - Purchase a Pre-Loaded Arduino from Synthetos.com  ===
 
 This is the easiest method to get your grblShield up and running out of box. &nbsp;Synthetos recommends this method for users that are new to microcontroller development, the Arduino world in general or just what something to work without any problems.&nbsp; 
 
@@ -45,7 +45,7 @@ This is the easiest method to get your grblShield up and running out of box. &nb
 
 <br>
 
-== Method 2 - Purchase a Pre-Loaded ATmega328p from Synthetos.com &nbsp;  ==
+=== Method 2 - Purchase a Pre-Loaded ATmega328p from Synthetos.com &nbsp;  ===
 
 This is not as easy as Method 1. &nbsp;However its the next best solution for individuals that do not want to have to purchase another Arduino and have experience in pulling DIP ([http://en.wikipedia.org/wiki/Dual_in-line_package dual inline pins]). 
 
@@ -63,7 +63,7 @@ This is not as easy as Method 1. &nbsp;However its the next best solution for in
 
 <br>
 
-== Method 3 - Use AVR Studio 4 to load grbl onto your Arduino. &nbsp;  ==
+=== Method 3 - Use AVR Studio 4 to load grbl onto your Arduino. &nbsp;  ===
 
 This is the most "involved" way to load grbl onto your Arduino, but also the most flexible. This method requires that you have access to a Windows based machine (or a Windows VM), download AVR Studio 4 and have access to an AVRISPMKII programmer. If any of the above mentioned requirements seem unknown to you you might want to use method 1 or 2 instead. &nbsp; 
 
