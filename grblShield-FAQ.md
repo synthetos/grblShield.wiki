@@ -10,13 +10,15 @@ Most of these questions here are about whether or not grblShield will work for a
 
 ### What size motors can it drive, and what do you mean by "2.5 amps per winding"?
 
+### Can I drive 2 motors with the Y (or some other) axis?
+
 ### What voltage and how big a power supply is needed?
 
 ### Why only 8x microstepping? Isn't 16 or 32 better?
 
 ### How about cooling - do I need heatsinks and/or a fan?
 
-### Can I get a case?
+### How do I set up grbl/grblShield for my Shapeoko?
 
 ### What version of grbl should I be running?
 
