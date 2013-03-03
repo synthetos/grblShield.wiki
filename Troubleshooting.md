@@ -4,30 +4,40 @@ Please use the forum if this guide does not get you going. And remember, these a
 
 You may also want to visit the [grblShield FAQ](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ) if you questions are about whether grblShield will work in your application, what motor sizes are supported, how big a power supply do you need, and that sort of thing.<br>
 
-## Table of Contents
-* [Start Here - Most Common Problems](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-commonproblems)
-
-## grblshield Troubleshooting
-
 When troubleshooting, please always bear the following precautions in mind: 
 
 **NEVER PLUG OR UNPLUG COMPONENTS WHEN THEY ARE POWERED**<br>
 **CAREFULLY OBSERVE VOLTAGE AND POLARITIES. DO NOT CONNECT THE POWER BACKWARDS**<br>
 **DO NOT FORCE THE CURRENT SETTING POTENTIOMETERS BEYOND THEIR 270 DEGREE ROTATION LIMIT. THEY WILL BREAK AND THAT AXIS WILL STOP WORKING<br>
 
+## Table of Contents
+* [Start Here - Most Common Problems](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-commonproblems)
+* [Motors won't turn](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-motorswontturn)
+* [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
+* [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
+* [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
+* [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
+* [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
+* [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
+* [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
+
+
 <a id="commonproblems"></a>
 ### Start Here - Most Common Problems
 
 These are some of the most common problems we have seen that may cause any of the specific symptoms in the items below. Please check these first if you are having issues. 
 
-&nbsp; &nbsp; 1. Power is not connected or is inadequate. Verify that the blue power indicator LED is lit and that you have between 12v and 30v to the board. Verify when idle and under motor load (if applicable) 
+1. Power is not connected or is inadequate. Verify that the blue power indicator LED is lit and that you have between 12v and 30v to the board. Verify when idle and under motor load (if applicable) 
 
-&nbsp; &nbsp; 2. Grbl is not loaded or not loaded correctly. Verify that you get the grbl prompt on power up or reset. It should look something like this: 
+2. Grbl is not loaded or not loaded correctly. Verify that you get the grbl prompt on power up or reset. It should look something like this: 
+
 <pre>Grbl 0.8c 
 '$' to dump current settings 
 ok</pre> 
-&nbsp; &nbsp; 3. grbl is misconfigured. If you have any doubts, set grbl settings back to these default values: 
-<pre>$0 = 755.91 (steps/mm x) 
+
+3. grbl is misconfigured. If you have any doubts, set grbl settings back to these default values: 
+<pre>
+$0 = 755.91 (steps/mm x) 
 $1 = 755.91 (steps/mm y) 
 $2 = 755.91 (steps/mm z) 
 $3 = 30 (microseconds step pulse) 
