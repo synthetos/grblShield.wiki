@@ -19,7 +19,7 @@ These are some of the most common problems we have seen that may cause any of th
 &nbsp; &nbsp; 1. Power is not connected or is inadequate. Verify that the blue power indicator LED is lit and that you have between 12v and 30v to the board. Verify when idle and under motor load (if applicable) 
 
 &nbsp; &nbsp; 2. Grbl is not loaded or not loaded correctly. Verify that you get the grbl prompt on power up or reset. It should look something like this: 
-<pre>Grbl 0.8a 
+<pre>Grbl 0.8c 
 '$' to dump current settings 
 ok</pre> 
 &nbsp; &nbsp; 3. grbl is misconfigured. If you have any doubts, set grbl settings back to these default values: 
