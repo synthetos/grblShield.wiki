@@ -12,4 +12,13 @@ Most of these questions here are about whether or not grblShield will work for a
 
 ### What voltage and how big a power supply is needed?
 
-### Why only 8x microstepping? Isn't 16 or 32 beter?
+### Why only 8x microstepping? Isn't 16 or 32 better?
+
+### How about cooling - do I need heatsinks and/or a fan?
+
+### Can I get a case?
+
+### What version of grbl should I be running?
+
+### How do I get grbl onto the Arduino?
+
