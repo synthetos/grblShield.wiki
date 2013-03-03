@@ -17,7 +17,7 @@ Connecting Power and Power Supply Requirements
 **Rule #1 - DO NOT CONNECT THE POWER BACKWARDS. YOU WILL BLOW OUT THE BOARD.**
 Having warned that now twice, Here's what to do.
 
-**STEP 1: Verify you have adequate power supplies**
+**STEP 1: Verify you have an adequate power supply**
 
 * GrblShield uses the Arduino's power supply for the digital logic so it only requires motor power to be provided. You can power the Arduino from its DC input connector, or more commonly we just power it from the USB port, i.e. no DC power supply.
 * You will want at least 4.5 amps if you are running 3 NEMA17 motors, or 6 amps for NEMA23s. 
