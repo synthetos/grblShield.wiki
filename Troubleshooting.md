@@ -11,7 +11,7 @@ When troubleshooting, please always bear the following precautions in mind:
 * **DO NOT FORCE THE CURRENT SETTING POTENTIOMETERS BEYOND THEIR 270 DEGREE ROTATION LIMIT. THEY WILL BREAK AND THAT AXIS WILL STOP WORKING**
 
 ## Table of Contents
-* [Start Here - Most Common Problems](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-commonproblems)
+* [**Start Here** - Most Common Problems](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-commonproblems)
 * [Motors won't turn](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-motorswontturn)
 * [One axis turns but another does not](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-axiswontturn)
 * [Motors turn once, but then not again](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-motorsturnonce)
@@ -23,7 +23,7 @@ When troubleshooting, please always bear the following precautions in mind:
 * [Motors turn, but drop steps (grinding noise), stop and start, stall, cut out, or other motion problems occur](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-dropsteps)
 
 <a id="commonproblems"></a>
-### Start Here - Most Common Problems
+### **Start Here** - Most Common Problems
 
 These are some of the most common problems we have seen that may cause any of the specific symptoms in the items below. Please check these first if you are having issues. 
 
