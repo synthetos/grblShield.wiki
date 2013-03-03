@@ -8,7 +8,7 @@ Look in the readme for the hex file.
 
 Grbl + grblShield works on Arduinos running the atmega328p chip. That means it works on the Unos, the "newer" Duemilanove's with the 328 chips (not the 168s) and most Uno variants that use the standard Uno pinout configurations. We normally use standard Arduino Unos (SMT or 28-pin DIP variety), or the Seeeduino as in the grblShield Shapeoko bundle.
 
-Grbl does not work on the old atmega168-based Arduinos, the Arduino Megas, or the ARM-based Dues. Some work is being done on grbl to make it will work on the Leonardo's but that's also not currently supported. Here are some boards we know won't work:
+Grbl does not work on the old atmega168-based Arduinos, the Arduino Megas, or the ARM-based Dues. Some work is being done on grbl to make it will work on the Leonardo's but that's also not currently supported. Here are some other boards we know won't work:
 
 *Arduino Mega - any version<br> 
 *Lilypad - non-standard IO pinout 
@@ -18,17 +18,13 @@ Grbl does not work on the old atmega168-based Arduinos, the Arduino Megas, or th
 
 == Getting grbl  ==
 
-There has been some confusion as to exactly how to to get grbl onto the Arduino hardware. There are a number of methods described in various places. We've tried many of them. Some work, some don't.&nbsp; 
-
-'''We recommend the following methods for obtaining/programming a grbl onto the Arduino hardware.&nbsp;'''<br> 
-While there are other ways to accomplish this task. These are the ONLY methods that we have found that work reliably enough to actually support.&nbsp;Any questions about other methods will be referred back to this list. 
+We recommend the following methods for obtaining/programming a grbl onto the Arduino hardware. While ther are other ways to flash grbl onto an Arduino, these are the ONLY methods that we have found that work reliably enough to actually support. Any questions about other methods will be referred back to this list. 
 
 #Purchase a Pre-Loaded Arduino Uno with the lastest version of grbl loaded. 
 #Purchase a Pre-Loaded ATmega328p chip with the lastest verison of the grbl firmware. 
 #Use AVR Studio 4 with an external AVR Programmer to flash grbl onto your Arduino. &nbsp;
 
 Each of these methods have their advantages / dis-advantages as described below. &nbsp;If none of the methods appeal to you to load grbl onto your Arduino you can see Contraptor's loading grbl instructions [http://www.contraptor.org/grbl-gcode-interpreter here]. &nbsp;However this is unsupported and will not be responded to if posted in the forums. 
-
 <br>
 
 == Method 1 - Purchase a Pre-Loaded Arduino from Synthetos.com  ==
