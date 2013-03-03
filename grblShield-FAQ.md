@@ -19,6 +19,10 @@ Most of these questions here are about whether or not grblShield will work for a
 
 ### How about cooling - do I need heatsinks and/or a fan?
 
+### What version of grbl should I be running?
+
+### How do I get grbl onto the Arduino?
+
 ### How do I set up grbl/grblShield for my Shapeoko?
 Your exact setup will vary depending on a few factors, but here are some good starting values taken from [this thread on the Shapeoko forum](http://www.shapeoko.com/forum/viewtopic.php?f=6&t=1220)
 <pre>
@@ -46,9 +50,6 @@ $20=250.000 (homing seek, mm/min)
 $21=100 (homing debounce, msec)
 $22=1.000 (homing pull-off, mm)
 </pre>
-### What version of grbl should I be running?
-
-### How do I get grbl onto the Arduino?
 
 ## grbl Questions
 The following are all really questions for grbl, not grblShield, but in an effort to make this easier we also answer some questions here or refer you to the [grbl wiki](https://github.com/grbl/grbl/wiki)
