@@ -4,3 +4,12 @@ Most of these questions here are about whether or not grblShield will work for a
 * [Getting grbl](https://github.com/synthetos/grblShield/wiki/Getting-grbl) - How to get the grbl firmware onto your Arduino<br>
 * [Using grblShield](https://github.com/synthetos/grblShield/wiki/Using-grblShield) - A guide to setting up and using your grblShield.<br>
 * [Troubleshooting grblShield](https://github.com/synthetos/grblShield/wiki/Troubleshooting) - If you're having problems bud I feel bad for you... Lets start here.
+
+# grblShield FAQ
+### What Arduinos will grbl / grblShield work with?
+
+### What size motors can it drive, and what do you mean by "2.5 amps per winding"?
+
+### What voltage and how big a power supply is needed?
+
+### Why only 8x microstepping? Isn't 16 or 32 beter?
