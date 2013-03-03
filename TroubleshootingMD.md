@@ -1,21 +1,13 @@
-## Table of Contents
-* [What Arduinos will grbl / grblShield work with?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-arduinos)
-* [What size motors can it drive, and what do you mean by "2.5 amps per winding"?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-motors)
-* [Can I drive 2 motors with the Y (or some other) axis?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-2motors)
-* [What voltage and how big a power supply is needed?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-powersupply)
-* [Why only 8x microstepping? Isn't 16 or 32 better?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-microsteps)
-* [How about cooling - do I need heatsinks and/or a fan?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-cooling)
-* [What version of grbl should I be running?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-grblversion)
-* [How do I get grbl onto the Arduino?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-flashing)
-* [How do I set up grbl/grblShield for my Shapeoko?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-shapeoko)
-* [How do I connect endstops for grbl?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-endstops)
-
-## grblshield Troubleshooting
 This page contains various issues people have had getting their systems to work. Take heart, if you are here. Most problems are easy to solve and have been seen before. In the few cases where the grblshield has gotten damaged we have can do a quick replacement or some other remedy. <br>
 
 Please use the forum if this guide does not get you going. And remember, these are *systems* consisting of mechanical, electrical and software components of which grblshield is just one part. So looking up and down the stack is often very helpful.<br> 
 
 You may also want to visit the [https://github.com/synthetos/grblShield/wiki/grblShield-FAQ grblShield FAQ] if you questions are about whether grblShield will work in your application, what motor sizes are supported, how big a power supply do you need, and that sort of thing.<br>
+
+## Table of Contents
+* [What Arduinos will grbl / grblShield work with?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-arduinos)
+
+## grblshield Troubleshooting
 
 When troubleshooting, please always bear the following precautions in mind: 
 
