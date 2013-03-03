@@ -35,7 +35,6 @@ These are some of the most common problems that may cause any of the specific sy
 ok</pre> 
 
 3. grbl is misconfigured. If you have any doubts, set grbl settings back to these default values or [Use these values if you are running a Shapeoko](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-shapeoko)
-
 <pre>
 $0 = 755.91 (steps/mm x) 
 $1 = 755.91 (steps/mm y) 
