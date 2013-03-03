@@ -21,7 +21,7 @@ Most of these questions here are about whether or not grblShield will work for a
 
 ### How do I set up grbl/grblShield for my Shapeoko?
 Your exact setup will vary depending on a few factors, but here are some good starting values taken from [this thread on the Shapeoko forum](http://www.shapeoko.com/forum/viewtopic.php?f=6&t=1220)
-
+<pre>
 $0=43.740 (x, step/mm)
 $1=43.740 (y, step/mm)
 $2=640.000 (z, step/mm)
@@ -45,7 +45,7 @@ $19=25.000 (homing feed, mm/min)
 $20=250.000 (homing seek, mm/min)
 $21=100 (homing debounce, msec)
 $22=1.000 (homing pull-off, mm)
-
+</pre>
 ### What version of grbl should I be running?
 
 ### How do I get grbl onto the Arduino?
