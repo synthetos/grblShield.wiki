@@ -8,9 +8,9 @@ You may also want to visit the [https://github.com/synthetos/grblShield/wiki/grb
 
 When troubleshooting, please always bear the following precautions in mind: 
 
+#'''NEVER PLUG OR UNPLUG COMPONENTS WHEN THEY ARE POWERED.'''
 #'''CAREFULLY OBSERVE VOLTAGE AND POLARITIES. DO NOT CONNECT THE POWER BACKWARDS.'''<br> 
 #'''DO NOT FORCE THE CURRENT SETTING POTENTIOMETERS BEYOND THEIR 270 DEGREE ROTATION LIMIT. THEY WILL BREAK AND THAT AXIS WILL STOP WORKING.''' 
-#'''NEVER PLUG OR UNPLUG COMPONENTS WHEN THEY ARE POWERED.'''
 
 == The most common problems  ==
 
