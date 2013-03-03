@@ -25,9 +25,9 @@ When troubleshooting, please always bear the following precautions in mind:
 <a id="commonproblems"></a>
 ### **Start Here** - Most Common Problems
 
-These are some of the most common problems we have seen that may cause any of the specific symptoms in the items below. Please check these first if you are having issues. 
+These are some of the most common problems that may cause any of the specific symptoms in the items below. Please check these first if you are having issues. 
 
-1. Power is not connected or is inadequate. Verify that the blue power indicator LED is lit and that you have between 12v and 30v to the board. Verify when idle and under motor load (if applicable) 
+1. Power is not connected or is inadequate. Verify that the blue power indicator LED is lit and that you have between 12v and 30v to the board. Verify this when idle, and when to motors are running. SOme supplies look fine then collapse once the motors energize. Look for variations in the blue LED.
 
 2. Grbl is not loaded or not loaded correctly. Verify that you get the grbl prompt on power up or reset. It should look something like this: 
 <pre>Grbl 0.8c 
