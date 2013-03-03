@@ -11,7 +11,7 @@ When troubleshooting, please always bear the following precautions in mind:
 * **DO NOT FORCE THE CURRENT SETTING POTENTIOMETERS BEYOND THEIR 270 DEGREE ROTATION LIMIT. THEY WILL BREAK AND THAT AXIS WILL STOP WORKING**
 
 ## Table of Contents
-* [**Start Here** - Most Common Problems](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-commonproblems)
+* [**START HERE** - Most common problems](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-commonproblems)
 * [Motors won't turn](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-motorswontturn)
 * [One axis turns but another does not](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-axiswontturn)
 * [Motors turn once, but then not again](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-motorsturnonce)
@@ -23,7 +23,7 @@ When troubleshooting, please always bear the following precautions in mind:
 * [Motors turn, but drop steps (grinding noise), stop and start, stall, cut out, or other motion problems occur](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-dropsteps)
 
 <a id="commonproblems"></a>
-### **Start Here** - Most Common Problems
+### START HERE - Most common problems
 
 These are some of the most common problems that may cause any of the specific symptoms in the items below. Please check these first if you are having issues. 
 
@@ -34,7 +34,8 @@ These are some of the most common problems that may cause any of the specific sy
 '$' to dump current settings 
 ok</pre> 
 
-3. grbl is misconfigured. If you have any doubts, set grbl settings back to these default values: 
+3. grbl is misconfigured. If you have any doubts, set grbl settings back to these default values or [Use these values if you are running a Shapeoko](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-shapeoko)
+
 <pre>
 $0 = 755.91 (steps/mm x) 
 $1 = 755.91 (steps/mm y) 
@@ -48,8 +49,6 @@ $8 = 50.00 (acceleration in mm/sec^2)
 $9 = 0.05 (cornering junction deviation in mm) 
 '$x=value' to set parameter or just '$' to dump current settings
 </pre>
-
-[Use these values if you are running a Shapeoko](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-shapeoko)
 
 <a id="motorswontturn"></a>
 ### Motors won't turn
