@@ -21,9 +21,6 @@ When troubleshooting, please always bear the following precautions in mind:
 * [Motor only turns one direction](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-onlyonedirection)
 * [Motors turn but stop and start erratically, or they lurch but don't turn](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-erratic)
 * [Motors turn, but drop steps (grinding noise), stop and start, stall, cut out, or other motion problems occur](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-dropsteps)
-* [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
-* [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
-* [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
 
 <a id="commonproblems"></a>
 ### Start Here - Most Common Problems
