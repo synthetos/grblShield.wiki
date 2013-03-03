@@ -24,18 +24,18 @@ Having warned that now twice, Here's what to do.
 * Voltage can be from +12 VDC to +30 VDC. We recommend using a 24 volt supply for better motor performance. The motors are more snappy, have more torque at speed, and (ironically) run cooler than with a 12v supply. Also, many 24 volt supplies have an output adjustment potentiometer that lets you go up as high as 30v. _[We love the Meanwell NES-350-24 (24 VDC @ 14.6 Amps). ABout $50 on eBay or Amazon. See the 6 amp little brother for somewhat less. Flip the switch on the side of the supply for 115 volt operation]_
 * Your power supply must have adequate current to drive the total number of motors in your setup. Most NEMA17's take 1-2 amps (per winding), NEMA23's take 2 amps or more. The stepper drivers can source up to 2.5 amps per winding (with cooling). Since not all windings are energized at the same time so a 4 amp supply is sufficient for NEMA17s, where 6 or more is recommended for NEMA23s - up to about 15 amps for heavier applications. At higher current levels cooling becomes the biggest issue. See Cooling section.
 
-**STEP2: Verify voltage and polarity - twice**
+**STEP 2: Verify voltage and polarity - twice**
 * Verify the voltage and polarity with a voltmeter before wiring the power lines to the board. In a standard ATX power supply ground will be black and +12v will be yellow. But ALWAYS double check any voltage and polarity before connecting and powering the board (as we have seen this violated by some supplies). Also, if you are using an ATX (PC) power supply you should check that you have modded it correctly for use as a general power supply. There are zillions of articles on the web about how to do this. Better yet, get a 24v supply.
 * Connect the power supply ground to the GND terminal and the positive voltage to the + terminal. **(FYI: The motor ground will be connected to the Arduino ground at the GND terminal in a single-point ground)*U*
 * Double check your connections before applying power.
 
-**STEP3: Power up the grblShield**
+**STEP 3: Power up the grblShield**
 * Before you plug the grblshield board onto the Arduino - apply power to the grblshield.
 * The BLUE power LED should light.
 
 If it does not, verify that your power supply is delivering the correct voltage and polarity, and that you have not mis-wired the board.  If you have damaged the board contact us about replacement for a re-work charge. All boards are fully tested before shipping.  Remember to disconnect board and Arduino power before plugging onto the Arduino.
 
-**STEP4: Power down the grblShield and connect to the Arduino**
+**STEP 4: Power down the grblShield and connect to the Arduino**
 * Plug the grblShield onto an Arduino. Remove all power and the USB connector before you do this. Be sure no pins are broken or sticking out.
 * Now you are ready to power up the entire unit.
 
