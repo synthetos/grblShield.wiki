@@ -22,3 +22,8 @@ Most of these questions here are about whether or not grblShield will work for a
 
 ### How do I get grbl onto the Arduino?
 
+## grbl Questions
+The following are all really questions for grbl, not grblShield, but in an effort to make this easier we also answer some questions here or refer you to the [grbl wiki](https://github.com/grbl/grbl/wiki)
+
+### How do I connect endstops for grbl?
+Use the pins labeled [here](https://github.com/grbl/grbl/wiki/Connecting-Grbl).
