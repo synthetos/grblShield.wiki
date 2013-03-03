@@ -13,14 +13,17 @@ When troubleshooting, please always bear the following precautions in mind:
 ## Table of Contents
 * [Start Here - Most Common Problems](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-commonproblems)
 * [Motors won't turn](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-motorswontturn)
+* [One axis turns but another does not](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-axiswontturn)
+* [Motors turn once, but then not again](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-motorsturnonce)
+* [Only one motor turns - cannot run multiple motors simultaneously](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-onlyonemotorturns)
+* [Motor turns, but travels way too much or too little](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-wrongtravel)
+* [Motor turns in the opposite direction from the way I want it to](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-wrongdirection)
+* [Motor only turns one direction](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-onlyonedirection)
+* [Motors turn but stop and start erratically, or they lurch but don't turn](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-erratic)
+* [Motors turn, but drop steps (grinding noise), stop and start, stall, cut out, or other motion problems occur](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-dropsteps)
 * [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
 * [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
 * [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
-* [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
-* [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
-* [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
-* [](https://github.com/synthetos/grblShield/wiki/Troubleshooting#wiki-)
-
 
 <a id="commonproblems"></a>
 ### Start Here - Most Common Problems
@@ -28,8 +31,7 @@ When troubleshooting, please always bear the following precautions in mind:
 These are some of the most common problems we have seen that may cause any of the specific symptoms in the items below. Please check these first if you are having issues. 
 
 1. Power is not connected or is inadequate. Verify that the blue power indicator LED is lit and that you have between 12v and 30v to the board. Verify when idle and under motor load (if applicable) 
-
-2. Grbl is not loaded or not loaded correctly. Verify that you get the grbl prompt on power up or reset. It should look something like this: 
+1. Grbl is not loaded or not loaded correctly. Verify that you get the grbl prompt on power up or reset. It should look something like this: 
 
 <pre>Grbl 0.8c 
 '$' to dump current settings 
@@ -53,7 +55,7 @@ $9 = 0.05 (cornering junction deviation in mm)
 ### Motors won't turn
 This is the most common startup problem and could be a number of things. Please check the items below in order 
 
-* Arduino is not properly set up with grbl. On power up or reset the USB console should respond with a "grbl 0.7d" or "grbl 0.8a" prompt. If not, see [[Getting grbl#Downloading_grbl|Getting grbl]] 
+* Arduino is not properly set up with grbl. On power up or reset the USB console should respond with a "grbl 0.8c" prompt (or similar). If not, see [Getting grbl](Getting grbl#Downloading_grbl) 
 * Power is not applied or not applied properly. Is the blue power indicator lit? Are you providing between 12 and 30 volts? grblshield will not work outside this range. See [[Using the grblShield#Connecting_Power_and_Power_Supply_Requirements|Connecting_Power_and_Power_Supply_Requirements]] 
 * Motors are not wired correctly. See [[Using the grblShield#Wiring_the_Motors|Wiring the Motors]]
 
