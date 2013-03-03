@@ -46,7 +46,10 @@ $6 = 0.10 (mm/arc segment)
 $7 = 28 (step port invert mask. binary = 00011100) 
 $8 = 50.00 (acceleration in mm/sec^2) 
 $9 = 0.05 (cornering junction deviation in mm) 
-'$x=value' to set parameter or just '$' to dump current settings</pre>
+'$x=value' to set parameter or just '$' to dump current settings
+</pre>
+
+Use these values if you are running a [Shapeoko](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-shapeoko)
 
 <a id="motorswontturn"></a>
 ### Motors won't turn
