@@ -49,7 +49,7 @@ $9 = 0.05 (cornering junction deviation in mm)
 '$x=value' to set parameter or just '$' to dump current settings
 </pre>
 
-Use these values if you are running a [Shapeoko](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-shapeoko)
+[Use these values if you are running a Shapeoko](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#wiki-shapeoko)
 
 <a id="motorswontturn"></a>
 ### Motors won't turn
@@ -98,74 +98,31 @@ These are indications of thermal shutdown. The TI stepper driver chips used on t
 ### Motors turn, but drop steps (grinding noise), stop and start, stall, cut out, or other motion problems occur
 If the motors are running but drop steps or otherwise do not run reliably when under load there are a number of possible issues. These are listed in "root cause" order (more or less). Earlier items should be verified first or the later items can only compensate for problems in the earlier items. Otherwise you might be able to get the machine to work for you but it won't be optimally tuned. Some of these topics are also covered in&nbsp;[https://github.com/synthetos/grblShield/wiki/Using-grblShield Using grblshield] &nbsp;<br><br> '''1. Problems in the mechanical system''' If one or more axes has too much friction or resistance to motion then the motors may not run reliably at high speeds or under load. Steppers lose torque as the speed goes up, so some symptoms show up as the speed increases. <br> 
 
-{| width="98%" border="1" align="left" cellpadding="1" cellspacing="1"
-|-
-! scope="col" | Issue 
-! scope="col" | Diagnosis / Solution
-|-
-| Too much cutting load 
-| If you try to take out too much material in a cut or a plunge (Z axis) the machine can't handle it. Solution: reduce feed rates, use cutting oil.<br>
-|-
-| Too much friction in travel 
-| Mechanically disconnect the motor from the shaft and test if the axis is too hard to move by hand. May be an alignment problem, an anti-lash nut being too tight, or it just needs oil.<br>
-|-
-| Uneven friction over travel 
-| Axis travels OK in the middle but gets tighter towards one or both ends. Could be shaft coupler runout (i.e. not concentric). Fix by getting better shaft couplers or possibly shimming (yuk).<br>
-|-
-| Shaft couplers are loose 
-| If slippage occurs under load or in part of the travel be sure all shaft couplers are tight. We've seen this on many home-assembled machines.<br>
-|-
-| Belts slip 
-| Overloading a belt-driven machine can cause the belts to slip. This is usually a symptom of one or more of the above problems.<br>
-|}
+	Issue | Diagnosis / Solution
+	--------|--------------------
+	Too much cutting load | If you try to take out too much material in a cut or a plunge (Z axis) the machine can't handle it. Solution: reduce feed rates, use cutting oil.
+	Too much friction in travel | Mechanically disconnect the motor from the shaft and test if the axis is too hard to move by hand. May be an alignment problem, an anti-lash nut being too tight, or it just needs oil.
+	Uneven friction over travel | Axis travels OK in the middle but gets tighter towards one or both ends. Could be shaft coupler runout (i.e. not concentric). Fix by getting better shaft couplers or possibly shimming (yuk).
+	Shaft couplers are loose | If slippage occurs under load or in part of the travel be sure all shaft couplers are tight. We've seen this on many home-assembled machines.
+	Belts slip | Overloading a belt-driven machine can cause the belts to slip. This is usually a symptom of one or more of the above problems.
 
-<br><br><br><br><br><br><br><br><br> '''2. Motor torque problems''' If the mechanical system is working well the next place to look is the motors. Stepper motors lose torque as they increase speed (as we've said before). It's also common (but not a given) for motors to lose torque as the microsteps are set to higher values. These problems are often highly dependent on settings, so see that section, too.&nbsp;<br> 
+**Motor torque problems** If the mechanical system is working well the next place to look is the motors. Stepper motors lose torque as they increase speed (as we've said before). It's also common (but not a given) for motors to lose torque as the microsteps are set to higher values. These problems are often highly dependent on settings, so see that section, too.&nbsp;<br> 
 
-{| width="98%" border="1" align="left" cellpadding="1" cellspacing="1"
-|-
-! scope="col" | Issue 
-! scope="col" | Diagnosis / Solution
-|-
-| Motor current set too low&nbsp; 
-| If motor current is set too low the motors will stall at speed, or even refuse to turn. Turn the motor current trimpot up (clockwise) until you get reliable motor operation.
-|-
-| Motor current set too high 
-| If motor current is too high the stepper driver chips will go into thermal cycling, turning on and off slowly or even very rapidly. Back off the current until this stops.&nbsp;<br>
-|-
-| Motors draw too much current 
-| If you can't get motor current just right the motors may require more current than the drivers can supply. Use lower power motors. You can run unipolar motors (6 wire) in lower-power mode by using the end taps and leaving the center tap floating.<br>
-|-
-| Heatsink / fan cool the drivers 
-| Grblshield will drive up to 2.5 amps per winding. For motors that draw more than 2.0 amps per winding we recommend heatsinking the chips and blowing air across the heatsinks. Fan cooling helps a lot.<br>
-|-
-| Microsteps set too high<br> 
-| If you have the microsteps set to 8 (factory default value) you may get more power by dropping to a lower value. See&nbsp;[https://github.com/synthetos/grblShield/wiki/Using-grblShield#wiki-microstepping Using grblshield Microstepping]
-|-
-| Power supply is insufficient<br> 
-| If you draw too much current some power supplies will simply offer less; others will throw their internal circuit breaker. You may be experiencing either case. Use smaller motors or a bigger power supply.
-|-
-| Voltage can be increased<br> 
-| Higher voltages provide better motor performance as current ramps faster. Ironically, the chips run cooler at higher voltages. Try increasing motor voltage from 12v to 19v, 24v or 30v (commonly used values)
-|}
+	Issue | Diagnosis / Solution
+	--------|--------------------
+	Motor current set too low | If motor current is set too low the motors will stall at speed, or even refuse to turn. Turn the motor current trimpot up (clockwise) until you get reliable motor operation.
+	Motor current set too high | If motor current is too high the stepper driver chips will go into thermal cycling, turning on and off slowly or even very rapidly. Back off the current until this stops.
+	Motors draw too much current | If you can't get motor current just right the motors may require more current than the drivers can supply. Use lower power motors. You can run unipolar motors (6 wire) in lower-power mode by using the end taps and leaving the center tap floating.
+	Heatsink / fan cool the drivers | Grblshield will drive up to 2.5 amps per winding. For motors that draw more than 2.0 amps per winding we recommend heatsinking the chips and blowing air across the heatsinks. Fan cooling helps a lot.
+	Microsteps set too high | If you have the microsteps set to 8 (factory default value) you may get more power by dropping to a lower value. See&nbsp;[https://github.com/synthetos/grblShield/wiki/Using-grblShield#wiki-microstepping Using grblshield Microstepping]
+	Power supply is insufficient | If you draw too much current some power supplies will simply offer less; others will throw their internal circuit breaker. You may be experiencing either case. Use smaller motors or a bigger power supply.
+	Voltage can be increased | Higher voltages provide better motor performance as current ramps faster. Ironically, the chips run cooler at higher voltages. Try increasing motor voltage from 12v to 19v, 24v or 30v (commonly used values)
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br> '''3. grbl settings problems''' If both the mechanical system and motors are working well the next place to look is the grbl settings. You will have had to have gotten these at least close to have done the motors, but here's a bit more. These settings are for Chamnit's fork, which has much improved acceleration handling over the simen/grbl root. Please use at least version 0.7d from chamnit/grbl (on github). This section just covers settings that affect motion reliability and doesn't go into a complete discussion of settings. For that see&nbsp;[http://dank.bengler.no/-/page/show/5474_configuringgrbl dank.bengler.no/-/page/show/5474_configuringgrbl]. The chart does address the changes to $8 and $9 on chamnit's fork, which are different than the simen/grbl release.<br> 
+**grbl settings problems** If both the mechanical system and motors are working well the next place to look is the grbl settings. You will have had to have gotten these at least close to have done the motors, but here's a bit more. These settings are for Chamnit's fork, which has much improved acceleration handling over the simen/grbl root. Please use at least version 0.7d from chamnit/grbl (on github). This section just covers settings that affect motion reliability and doesn't go into a complete discussion of settings. For that see&nbsp;[http://dank.bengler.no/-/page/show/5474_configuringgrbl dank.bengler.no/-/page/show/5474_configuringgrbl]. The chart does address the changes to $8 and $9 on chamnit's fork, which are different than the simen/grbl release.<br> 
 
-{| width="98%" border="1" align="left" cellpadding="1" cellspacing="1"
-|-
-! scope="col" | Issue 
-! scope="col" | Diagnosis / Solution
-|-
-| $4 max feed rate 
-| If this is set too high the motors will stall or lose steps during G1, G2 or G3 operations. A modest value is 500 mm/min for a leadscrew machine. Setting this right requries some experimantation to find a fast speed that doesn't stall your motors. This value may need to be changed per job depending on cutting tools and materials (cutting load).
-|-
-| $5 max seek rate 
-| If this is set too high the motors will stall or lose steps during G0 operations. A modest value is 500 mm/min for a leadscrew machine.&nbsp;This value should not need to be changed between jobs.<br>
-|-
-| $8 = acceleration in mm/sec^2 
-| A typical value for this will be 50,000 for a leadscrew machine. Accelerations too high will cause stalls during acceleration ramps (motion start).<br>
-|-
-| $9 = cornering junction deviation in mm 
-| This is a complicated value that's typicall on the order of 0.05 mm. Sonny Jeon describes it here: [http://onehossshay.wordpress.com/2011/09/24/improving_grbl_cornering_algorithm/ onehossshay.wordpress.com/2011/09/24/improving_grbl_cornering_algorithm/]<br>
-|}
-
-&nbsp;
+	Issue | Diagnosis / Solution
+	--------|--------------------
+	$4 max feed rate | If this is set too high the motors will stall or lose steps during G1, G2 or G3 operations. A modest value is 500 mm/min for a leadscrew machine. Setting this right requries some experimantation to find a fast speed that doesn't stall your motors. This value may need to be changed per job depending on cutting tools and materials (cutting load).
+	$5 max seek rate | If this is set too high the motors will stall or lose steps during G0 operations. A modest value is 500 mm/min for a leadscrew machine.&nbsp;This value should not need to be changed between jobs.
+	$8 = acceleration in mm/sec^2 | A typical value for this will be 50,000 for a leadscrew machine. Accelerations too high will cause stalls during acceleration ramps (motion start).<br>
+	$9 = cornering junction deviation in mm | This is a complicated value that's typicall on the order of 0.05 mm. Sonny Jeon describes it here: [http://onehossshay.wordpress.com/2011/09/24/improving_grbl_cornering_algorithm/ onehossshay.wordpress.com/2011/09/24/improving_grbl_cornering_algorithm/]<br>
