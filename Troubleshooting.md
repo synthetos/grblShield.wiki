@@ -28,8 +28,8 @@ When troubleshooting, please always bear the following precautions in mind:
 These are some of the most common problems we have seen that may cause any of the specific symptoms in the items below. Please check these first if you are having issues. 
 
 1. Power is not connected or is inadequate. Verify that the blue power indicator LED is lit and that you have between 12v and 30v to the board. Verify when idle and under motor load (if applicable) 
-1. Grbl is not loaded or not loaded correctly. Verify that you get the grbl prompt on power up or reset. It should look something like this: 
 
+2. Grbl is not loaded or not loaded correctly. Verify that you get the grbl prompt on power up or reset. It should look something like this: 
 <pre>Grbl 0.8c 
 '$' to dump current settings 
 ok</pre> 
