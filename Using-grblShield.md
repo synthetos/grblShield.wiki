@@ -15,7 +15,7 @@ Connecting Power and Power Supply Requirements
 ----------------------------------------------
 
 **Rule #1 - DO NOT CONNECT THE POWER BACKWARDS. YOU WILL BLOW OUT THE BOARD.**
-Having warned that now twice, Here's what to do.
+Having warned now twice, here's what to do.
 
 **STEP 1: Verify you have an adequate power supply**
 
