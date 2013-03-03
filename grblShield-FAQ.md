@@ -8,10 +8,12 @@ Most of these questions here are about whether or not grblShield will work for a
 
 **Table of Contents**
 
-[What Arduinos will grbl / grblShield work with?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#arduinos)
+* [What Arduinos will grbl / grblShield work with?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#arduinos)
+* [How do I connect endstops for grbl?](https://github.com/synthetos/grblShield/wiki/grblShield-FAQ#endstops)
 
 # grblShield FAQ
-<a id="arduinos"></a>### What Arduinos will grbl / grblShield work with?
+<a id="arduinos"></a>
+### What Arduinos will grbl / grblShield work with?
 
 ### What size motors can it drive, and what do you mean by "2.5 amps per winding"?
 
@@ -58,5 +60,6 @@ $22=1.000 (homing pull-off, mm)
 ## grbl Questions
 The following are all really questions for grbl, not grblShield, but in an effort to make this easier we also answer some questions here or refer you to the [grbl wiki](https://github.com/grbl/grbl/wiki)
 
-<a id="endstops"></a>### How do I connect endstops for grbl?
+<a id="endstops"></a>
+### How do I connect endstops for grbl?
 Use the pins labeled [here](https://github.com/grbl/grbl/wiki/Connecting-Grbl).
