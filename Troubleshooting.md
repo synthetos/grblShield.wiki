@@ -64,7 +64,7 @@ Check if this is an axis problem or a motor problem by swapping the motors to di
 * If the same axis is still not working it's probably an axis problem. Set the current pot to the mid-point and try again. Almost any motor will run from the mid-point setting. If the motor energizes but still doesn't turn, bump the current setting up a bit. Be sure not to force the current setting pot past its 270 degree limit. If this happens the pot will spin freely through 360, 720 or 1080 degrees like an Olympic skater. This means it's broken and that axis will no longer work. If this is the case you should either replace the surface mount pot yourself - it's a Murata PVG3G502C01R00 available from Mouser Electronics, or contact us to return the board. 
 * You might also check you don't have a bent pin on the grblShield that is preventing the step signal from getting to the shield. Arduino digital line D2 is Xstep, D3 is Ystep, D4 is Zstep. 
 * This can also happen if the current-setting potentiometer has failed and is delivering zero (or minimal) volts to the driver chip. You can test the voltage coming from the single pad that is closest to the row of small surface mount components in between the drivers.
-* If the same motor is still not working it's a probably motor problem. Check the current setting and the wiring on your motors. See [[Using the grblShield#Wiring_the_Motors|Wiring the Motors]]
+* If the same motor is still not working it's a probably motor problem. Check the current setting and the wiring on your motors. See [wiring motors](https://github.com/synthetos/grblShield/wiki/Using-grblShield#wiring-the-motors)
 
 <a id="motorsturnonce"></a>
 ### Motors turn once, but then not again
@@ -72,7 +72,7 @@ This may be because you are issuing the same Gcode command twice in a row. Issui
 
 <a id="onlyonemotorturns"></a>
 ### Only one motor turns - cannot run multiple motors simultaneously
-This could be because your power supply is not up to the job. See [[Using the grblShield#Connecting_Power_and_Power_Supply_Requirements|Connecting_Power_and_Power_Supply_Requirements]]<br> In some other cases this was actually because the user was testing multi-motor operation using absoute-mode Gcode commands as above. 
+This could be because your power supply is not up to the job. In some other cases this was actually because the user was testing multi-motor operation using absoute-mode Gcode commands as above. 
 
 <a id="wrongtravel"></a>
 ### Motor turns, but travels way too much or too little
