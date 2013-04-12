@@ -76,7 +76,9 @@ This could be because your power supply is not up to the job. In some other case
 
 <a id="wrongtravel"></a>
 ### Motor turns, but travels way too much or too little
-This is almost always a grbl settings issue. Grblshield is set by "factory" (ahem) default to 8x microsteps on each axis, or X and Y at 8x and Z at 2x if the Shapeoko mod has been made.<br> See these references for help with settings:<br> https://github.com/grbl/grbl/wiki/Configuring-Grbl<br> http://noblesque.org.uk/ShapeOko/grblcalc/ 
+This is almost always a grbl settings issue. Grblshield is set by "factory" (ahem) default to 8x microsteps on each axis, or X and Y at 8x and Z at 2x if the Shapeoko mod has been made.<br> See these references for help with settings:<br> 
+https://github.com/grbl/grbl/wiki/Configuring-Grbl-v0.8<br> 
+http://noblesque.org.uk/ShapeOko/grblcalc/ 
 
 <a id="wrongdirection"></a>
 ### Motor turns in the opposite direction from the way I want it to
