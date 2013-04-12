@@ -21,12 +21,15 @@ Most of these questions here are about whether or not grblShield will work for a
 # grblShield FAQ
 <a id="arduinos"></a>
 ### What Arduinos will grbl / grblShield work with?
+GrblShield works with any Arduino that grbl works with and that has a standard Arduino shield connector pinout. It works with both R2 and R3 Arduino footprints. Realistically speaking this means grblShield works with Unos and some of the older Diecimila's. Grbl does not run on the Due, Leonardo, or MEGAs. GrblShield does not plug into non-standard footprint Arduinos such as the lillypad or the nano.
 
 <a id="motors"></a>
 ### What size motors can it drive, and what do you mean by "2.5 amps per winding"?
+Almost any NEMA17 motor will work, and most NEMA23's will work. The chips are rated to 2.5 amps per winding, but if you are driving them that hard (or harder) you should really fan cool them. 
 
 <a id="2motors"></a>
 ### Can I drive 2 motors with the Y (or some other) axis?
+Yes.
 
 <a id="powersupply"></a>
 ### What voltage and how big a power supply is needed?
