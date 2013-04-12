@@ -54,8 +54,8 @@ $9 = 0.05 (cornering junction deviation in mm)
 This is the most common startup problem and could be a number of things. Please check the items below in order 
 
 * Arduino is not properly set up with grbl. On power up or reset the USB console should respond with a "grbl 0.8c" prompt (or similar). If not, see [Getting grbl](Getting grbl#Downloading_grbl) 
-* Power is not applied or not applied properly. Is the blue power indicator lit? Are you providing between 12 and 30 volts? grblshield will not work outside this range.  
-* Motors are not wired correctly.
+* Power is not applied or not applied properly. Is the blue power indicator lit? Are you providing between 12 and 30 volts? grblshield will not work outside this range. See [Connecting grblShield](https://github.com/synthetos/grblShield/wiki/Using-grblShield#connecting-power-and-power-supply-requirements) 
+* Motors are not wired correctly. See [wiring motors](https://github.com/synthetos/grblShield/wiki/Using-grblShield#wiring-the-motors)
 
 <a id="axiswontturn"></a>
 ### One axis turns but another does not
@@ -63,6 +63,7 @@ Check if this is an axis problem or a motor problem by swapping the motors to di
 
 * If the same axis is still not working it's probably an axis problem. Set the current pot to the mid-point and try again. Almost any motor will run from the mid-point setting. If the motor energizes but still doesn't turn, bump the current setting up a bit. Be sure not to force the current setting pot past its 270 degree limit. If this happens the pot will spin freely through 360, 720 or 1080 degrees like an Olympic skater. This means it's broken and that axis will no longer work. If this is the case you should either replace the surface mount pot yourself - it's a Murata PVG3G502C01R00 available from Mouser Electronics, or contact us to return the board. 
 * You might also check you don't have a bent pin on the grblShield that is preventing the step signal from getting to the shield. Arduino digital line D2 is Xstep, D3 is Ystep, D4 is Zstep. 
+* This can also happen if the current-setting potentiometer has failed and is delivering zero (or minimal) volts to the driver chip. You can test the voltage coming from the single pad that is closest to the row of small surface mount components in between the drivers.
 * If the same motor is still not working it's a probably motor problem. Check the current setting and the wiring on your motors. See [[Using the grblShield#Wiring_the_Motors|Wiring the Motors]]
 
 <a id="motorsturnonce"></a>
