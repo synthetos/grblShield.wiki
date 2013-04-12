@@ -27,7 +27,7 @@ When troubleshooting, please always bear the following precautions in mind:
 
 These are some of the most common problems that may cause any of the specific symptoms in the items below. Please check these first if you are having issues. 
 
-1. Power is not connected or is inadequate. Verify that the blue power indicator LED is lit and that you have between 12v and 30v to the board. Verify this when idle, and when to motors are running. SOme supplies look fine then collapse once the motors energize. Look for variations in the blue LED.
+1. Power is not connected or is inadequate. Verify that the blue power indicator LED is lit and that you have between 12v and 30v to the board. Verify this when idle, and when to motors are running. Some power supplies look fine then collapse or get excessively noisy once the motors energize. Look for variations in the blue LED.
 
 2. Grbl is not loaded or not loaded correctly. Verify that you get the grbl prompt on power up or reset. It should look something like this: 
 <pre>Grbl 0.8c 
@@ -54,8 +54,8 @@ $9 = 0.05 (cornering junction deviation in mm)
 This is the most common startup problem and could be a number of things. Please check the items below in order 
 
 * Arduino is not properly set up with grbl. On power up or reset the USB console should respond with a "grbl 0.8c" prompt (or similar). If not, see [Getting grbl](Getting grbl#Downloading_grbl) 
-* Power is not applied or not applied properly. Is the blue power indicator lit? Are you providing between 12 and 30 volts? grblshield will not work outside this range. See [[Using the grblShield#Connecting_Power_and_Power_Supply_Requirements|Connecting_Power_and_Power_Supply_Requirements]] 
-* Motors are not wired correctly. See [[Using the grblShield#Wiring_the_Motors|Wiring the Motors]]
+* Power is not applied or not applied properly. Is the blue power indicator lit? Are you providing between 12 and 30 volts? grblshield will not work outside this range.  
+* Motors are not wired correctly.
 
 <a id="axiswontturn"></a>
 ### One axis turns but another does not
