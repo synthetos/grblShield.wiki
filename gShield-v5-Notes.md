@@ -10,6 +10,7 @@ You can tell if your Arduino has an R3 pinout if the power connector (bottom lef
 
 Earlier revisions (R2) have 6 pin power connectors. In this case when you plug on the gShield there are 2 pins hanging in mid-air. This is OK, but you need to reconnect the power. See "5v Power", below.
 
+###gShield Logic Power Jumpers
 ![gShield v5 power section](http://farm8.staticflickr.com/7358/10699530743_eb69873b10_h.jpg)
 The power selection section is the J11 jumper right under the left-most motor connector in the picture above. The power section has 3 positions:
 
