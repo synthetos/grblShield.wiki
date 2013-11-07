@@ -19,8 +19,8 @@ The power jumper is the J11 (2x3) jumper right under the left-most motor connect
 * Right Position - connects to 5 volts
 
 
-### IOREF Power (Left Position, Factory jumper position)
-In the factory shipped position shown above the board power is provided from the IOREF pin of the Arduino. This is what you want if the Arduino has an R3 pinout
+### IOREF Power (Left Position, Factory jumper position, as shown)
+In the factory shipped position shown above the board power is provided from the IOREF pin of the Arduino. This is what you want if the Arduino has an R3 pinout.
 
 ### 3.3 Volt Power (Middle Position)
 Most applications will not use this position. But it's available because it is an option
