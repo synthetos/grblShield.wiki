@@ -7,5 +7,5 @@ Welcome to the gShield wiki!
 [Getting grbl](https://github.com/synthetos/grblShield/wiki/Getting-grbl) - How to get the grbl firmware onto your Arduino<br>
 [Using gShield](https://github.com/synthetos/grblShield/wiki/Using-grblShield) - A guide to setting up and using your gShield.<br>
 [Projects Using gShield](https://github.com/synthetos/grblShield/wiki/Projects-Using-grblShield) - A collection of links from customers using gShield in their projects.<br>
-[Troubleshooting gShield](https://github.com/synthetos/grblShield/wiki/Troubleshooting) - If you're having problems bud I feel bad for you... Lets start here.
+[Troubleshooting gShield](https://github.com/synthetos/grblShield/wiki/Troubleshooting) - If you're having problems bud I feel bad for you... Lets start here.<br>
 [gShield v5 Notes](https://github.com/synthetos/grblShield/wiki/gShield-v5-Notes)
