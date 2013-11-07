@@ -12,7 +12,7 @@ Earlier revisions (R2) have 6 pin power connectors. In this case when you plug o
 
 ###gShield Logic Power Jumpers
 ![gShield v5 power section](http://farm8.staticflickr.com/7358/10699530743_eb69873b10_h.jpg)
-The power selection section is the J11 jumper right under the left-most motor connector in the picture above. The power section has 3 positions:
+The power jumper is the J11 (2x3) jumper right under the left-most motor connector in the picture above. The logic power jumper has 3 positions:
 
 * Left Position (Factory jumper position) - connects to IOREF
 * Middle Position - connects to 3.3 volts
