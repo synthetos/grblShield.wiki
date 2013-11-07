@@ -83,44 +83,27 @@ Connect the motors to the grblShield, remembering Rule #3:
  **NEVER CONNECT OR DISCONNECT BOARDS OR MOTORS WHEN ANYTHING IS
 POWERED.**
 
-grbl Settings
+###grbl Settings
 -------------
 
 Please go here for guidance on [grbl 0.8 Settings](https://github.com/grbl/grbl/wiki/Configuring-Grbl-v0.8)
 
-Setting Motor Current
----------------------
+###Setting Motor Current
+Motor current for each axis is adjusted with the 5mm trimpot next to that axis. Clockwise increases current, counter-clockwise decreases current.
 
-Motor current for each axis is adjusted with the 3mm trimpot next to
-that axis.
- Clockwise increases current, counter-clockwise decreases current.
+**Do not over-torque these pots - they are tiny and gentle and will break. The pots have 270 degrees of rotation.**
 
-**Do not over-torque these pots - they are tiny and gentle and will
-break. The pots have 270 degrees of rotation.**
+You want the motor current set slightly above the range you need for your application, but not much higher. Overdriving the motors draws more current and risks overheating or thermal shutdown.
 
- You want the motor current set slightly above the range you need for
-your application, but not much higher.
- Overdriving the motors draws more current and risks overheating or
-thermal shutdown.
+Start by setting current to zero by turning the trimpot all the way counter-clockwise. Then issue a very long Gcode command for that axis, something like g0x1000. 
 
- Start by setting current to zero by turning the trimpot all the way
-counter-clockwise.
- Then issue a very long Gcode command for that axis, something like
-g0x1000
- Turn the trimpot clockwise until the motor starts moving reliably.
- You can hit the reset button and re-enter the Gcode command to verify
-that it will start at this current setting.
- Mark this lower bound pot setting.
+Turn the trimpot clockwise until the motor starts moving reliably. You can hit the reset button and re-enter the Gcode command to verify that it will start at this current setting. Mark this lower bound pot setting.
 
-Next continue to turn up the pot until the motor starts to cycle on and off - indicating thermal shutdown is occuring.  Now back off until the cycling stops. Cycling will occur under thermal shutdown, and only gets more severe as the current goes up - where it appears the motor is stuttering.
-Thermal shutdown is, of course, to be avoided, but we've never seen it
-actually damage the drivers or motors and we've seen some pretty abusive
-cases!
-Mark the spot just below thermal shutdown as the upper limit.
-Now read about cooling to increase the upper limit.
-Cooling
--------
+Next continue to turn up the pot until the motor starts to cycle on and off - indicating thermal shutdown is occurring.  Now back off until the cycling stops. Cycling will occur under thermal shutdown, and only gets more severe as the current goes up - where it appears the motor is stuttering. Thermal shutdown is, of course, to be avoided, but we've never seen it actually damage the drivers or motors and we've seen some pretty abusive cases!
 
+Mark the spot just below thermal shutdown as the upper limit. Realize that sending more power to the motors than they need will not only reduce their life, but they will not perform as well. Find the right spot for the current by running a few jobs. Too much current is just as bad as too little.
+
+###Cooling
 You can get more headroom before thermal shutdown by cooling the board.
 As much of the board as possible is 2 oz. heatsink copper.
  Both top and bottom copper provide cooling. But you can only do so much
