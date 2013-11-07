@@ -1,6 +1,8 @@
-![gShield v5 power section](http://farm8.staticflickr.com/7358/10699530743_eb69873b10_h.jpg)
+## Differences Between the v4 and v5.
+There are almost none (other than the lower price). The v5 provides a set of power options for compatibility with a large array of Arduinos and Arduino clones. The v5 is compatible with R3 Unos and other R3 Arduinos, including. Most Arduinos shipped in the last year or so are R3s. If you have an older Arduino or a clone you might need to change the logic power jumper.
 
-##v5 Logic Power Options
+##v5 Logic Power Jumper Options
+![gShield v5 power section](http://farm8.staticflickr.com/7358/10699530743_eb69873b10_h.jpg)
 
 The power selection section is the J11 jumper right under the left-most motor connector in the picture above. The power section has 3 positions:
 
@@ -9,7 +11,6 @@ The power selection section is the J11 jumper right under the left-most motor co
 * Right Position - connects to 5 volts
 
 ###Setting Voltage Position
-In most cases you will not need to change anything. R3 Unos and other Arduinos, including the Due work "out of the box". If you have an older Arduino or a clone you might need to change the jumper.
 
 * **Left Position (Factory jumper position)** In the factory shipped position shown above the board power is provided from the IOREF pin of the Arduino. This is what you want if the Arduino has an R3 pinout:
 ![Arduino R3 Pinout](http://www.adafruit.com/adablog/wp-content/uploads/2012/05/ArduinoUno_R3_Pinouts_600.png)
