@@ -1,4 +1,4 @@
-![grblShield v4](http://farm9.staticflickr.com/8386/8503354005_3c79e4de6f.jpg)
+![gShield v5](http://farm4.staticflickr.com/3767/10699531753_10d41a48fa_h.jpg)
 
 ## Precautions
 Please observe the following precautions when using grblShield or any
