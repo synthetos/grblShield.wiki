@@ -19,11 +19,11 @@ The power jumper is the J11 (2x3) jumper right under the Z axis motor connector.
 * Right Position - connects to 5 volts
 
 
-### IOREF Power (Left Position, Factory jumper position, as shown)
-In the factory shipped position shown above the board power is provided from the IOREF pin of the Arduino. This is what you want if the Arduino has an R3 pinout.
+### IOREF Power (Left Position, as shown)
+Boards are shipped with a jumper soldered in the IOREF position. In this position logic power is provided from the IOREF pin of the Arduino. This is what you want if the Arduino has an R3 pinout. IOREF will provide 5 volts to the gShield if you plug it onto an Uno, and 3.3v if you plug it onto a Due.
 
 ### 3.3 Volt Power (Middle Position)
-Most applications will not use this position. But it's available because it is an option
+Most applications will not use this position. But it's available because it is an option.
 
-###5 Volt Power (Right Position)
-If you have an R2 Arduino, or a clone that does not provide IOREF you will need to move the jumper from the left position to this right-most position - i.e. 
+### 5 Volt Power (Right Position)
+If you have an R2 Arduino or a clone that does not provide IOREF you will need to move the jumper from the left position to this right-most position - 
