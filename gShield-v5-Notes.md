@@ -6,7 +6,7 @@ The v5 is compatible with R3 Unos and other R3 Arduinos, including the Arduino D
 
 ![Arduino R3 Pinout](http://www.adafruit.com/adablog/wp-content/uploads/2012/05/ArduinoUno_R3_Pinouts_600.png)
 
-You can tell if your Arduino has an R3 pinout if the power connector (bottom left) has 8 pins. If this is true you don't need to change anything. (Please note, some clones - such as the Seeduino - also have 8 position connectors but are not R3 pinout and do not provide the IOREF signal on Pin 1. Please see the 5v power section, below.)
+You can tell if your Arduino has an R3 pinout if the power connector (bottom left) has 8 pins. If this is true you don't need to change anything. (Please note, some clones - such as the Seeduino - also have 8 position connectors but are not R3 pinout and do not provide the IOREF signal on the additional pins. Please see the 5v power section, below.)
 
 Earlier revisions (R2) have 6 pin power connectors. In this case when you plug on the gShield there are 2 pins hanging in mid-air. This is OK, but you need to reconnect the power. See "5v Power", below. If you have an R3. If you have an older Arduino or a clone you may need to change the logic power jumper.
 
