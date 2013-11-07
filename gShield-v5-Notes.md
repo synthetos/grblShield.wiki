@@ -1,5 +1,5 @@
 ## Differences Between the v4 and v5
-There are almost none (other than the lower price). The v5 provides some additional options for selecting logic power for compatibility with a large array of Arduinos and Arduino clones. This does not affect the motor power, which is the same on all gShield versions (v1 - v5).
+There are almost no differences between the v4 and v5 gShield. The v5 provides some additional options for selecting logic power for compatibility with a large array of Arduinos and Arduino clones. This does not affect the motor power, which is the same on all gShield versions (v1 - v5).
 
 ##v5 Logic Power Jumper Options
 The v5 is compatible with R3 Unos and other R3 Arduinos, including. Most Arduinos shipped in the last year or so are R3s, and look like this: 
