@@ -1,5 +1,7 @@
 ![gShield v5 power section](http://farm8.staticflickr.com/7358/10699530743_eb69873b10_h.jpg)
 
+##v5 Logic Power Options
+
 The power selection section is the J11 jumper right under the left-most motor connector in the picture above. The power section has 3 positions:
 
 * Left Position (Factory jumper position) - connects to IOREF
