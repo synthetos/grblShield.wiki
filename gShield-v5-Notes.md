@@ -1,4 +1,4 @@
-## Differences Between the v4 and v5.
+## Differences Between the v4 and v5
 There are almost none (other than the lower price). The v5 provides a set of power options for compatibility with a large array of Arduinos and Arduino clones. The v5 is compatible with R3 Unos and other R3 Arduinos, including. Most Arduinos shipped in the last year or so are R3s. If you have an older Arduino or a clone you might need to change the logic power jumper.
 
 ##v5 Logic Power Jumper Options
