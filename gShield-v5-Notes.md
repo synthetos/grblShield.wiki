@@ -6,6 +6,8 @@ The power selection section is the J11 jumper right under the left-most motor co
 * Middle Position - connects to 3.3 volts
 * Right Position - connects to 5 volts
 
+###Setting Voltage Position
+In most cases you will not need to change anything. R3 Unos and other Arduinos, including the Due work "out of the box". If you have an older Arduino or a clone you might need to change the jumper.
 
 * **Left Position (Factory jumper position)** In the factory shipped position shown above the board power is provided from the IOREF pin of the Arduino. This is what you want if the Arduino has an R3 pinout:
 ![Arduino R3 Pinout](http://www.adafruit.com/adablog/wp-content/uploads/2012/05/ArduinoUno_R3_Pinouts_600.png)
