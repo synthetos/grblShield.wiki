@@ -80,12 +80,9 @@ Attach one pair to A1/A2 and the other pair to B1/B2. If the motor spin needs to
 polarity setting.
 
 Connect the motors to the grblShield, remembering Rule #3:
- **NEVER CONNECT OR DISCONNECT BOARDS OR MOTORS WHEN ANYTHING IS
-POWERED.**
+ **NEVER CONNECT OR DISCONNECT BOARDS OR MOTORS WHEN ANYTHING IS POWERED.**
 
 ###grbl Settings
--------------
-
 Please go here for guidance on [grbl 0.8 Settings](https://github.com/grbl/grbl/wiki/Configuring-Grbl-v0.8)
 
 ###Setting Motor Current
@@ -104,22 +101,13 @@ Next continue to turn up the pot until the motor starts to cycle on and off - in
 Mark the spot just below thermal shutdown as the upper limit. Realize that sending more power to the motors than they need will not only reduce their life, but they will not perform as well. Find the right spot for the current by running a few jobs. Too much current is just as bad as too little.
 
 ###Cooling
-You can get more headroom before thermal shutdown by cooling the board.
-As much of the board as possible is 2 oz. heatsink copper.
- Both top and bottom copper provide cooling. But you can only do so much
-given the limits of the Arduino shield footprint.
+You can get more headroom before thermal shutdown by cooling the board. As much of the board as possible is 2 oz. heatsink copper. Both top and bottom copper provide cooling. But you can only do so much given the limits of the Arduino shield footprint.
 
-Heatsinking the drivers will help. We (will) offer some small heatsinks
-on the site, or a normal DIP or T0-220 heatsink will fit (if somewhat
-off-center, due to the caps).
+Heatsinking the drivers will help, but it's far better to fan cool the board. Realize that most of the heat is radiated off the bottom of the board, so be sure that the fan blows both over the board and through the gap
+between the shield and the Arduino.
 
-Better still is a fan blowing over the board and through the gap
-between the shield and the arduino.
-
-Or both.
-
-<a id="microstepping"></a>Microstepping
--------------
+<a id="microstepping"></a>
+###Microstepping
 The microstepping setting shipped from Synthetos is all set to 8x (unless you got a "Shapeokomod" added on to your order), which is the maximum resolution the drivers support. Note: See spec sheet for the [TI DRV 8818 Spec Sheet](http://www.ti.com/product/drv8818?DCMP=hpa_motor_drv8818&HQS=drv8818-pr) for more information.
 
 If you want to change the the jumper settings you need to add or remove standard .100 jumpers to 4 pin male headers.  See Image Below: 
@@ -127,9 +115,7 @@ If you want to change the the jumper settings you need to add or remove standard
 The image above does not show 8x micro stepping configuration.  However, if you want 8x just remove all jumpers from the board.
 
   
-Streaming Gcode to grbl
------------------------
-
+### Streaming Gcode to grbl
 Grbl wants to see gcode fed to it over the USB serial port one line at a time. It like to synchronize on the "ok" prompt. The officially supported software for doing this is gcodeSender.
 
 You can download gcodeSender [here.](https://github.com/OttoHermansson/GcodeSender/downloads)
