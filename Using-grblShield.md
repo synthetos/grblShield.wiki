@@ -6,8 +6,7 @@ other Arduino or CNC electronics
 
 * **NEVER PLUG OR UNPLUG COMPONENTS WHEN THEY ARE POWERED.**
 * **CAREFULLY OBSERVE VOLTAGE AND POLARITIES. DO NOT CONNECT THE POWER BACKWARDS.**
-* **DO NOT FORCE THE CURRENT SETTING POTENTIOMETERS BEYOND THEIR 270
-    DEGREE ROTATION LIMIT. THEY WILL BREAK AND THAT AXIS WILL STOP WORKING**
+* **DO NOT FORCE THE CURRENT SETTING POTENTIOMETERS BEYOND THEIR 270 DEGREE ROTATION LIMIT. THEY WILL BREAK AND THAT AXIS WILL STOP WORKING**
 
 ...and remember to disconnect the USB plug from USB powered Arduinos.
 
@@ -20,8 +19,9 @@ Having warned now twice, here's what to do.
 **STEP 1: Verify you have an adequate power supply**
 
 * GrblShield uses the Arduino's power supply for the digital logic so it only requires motor power to be provided. You can power the Arduino from its DC input connector, or more commonly we just power it from the USB port, i.e. no DC power supply.
-* The power supply must have adequate current to drive the total number of motors in your setup. Most NEMA17's take 1-2 amps, NEMA23's take 2 amps or more. The stepper drivers can source up to 2.5 amps (with cooling). A 4.5 amp supply is sufficient for NEMA17s, where 6 or more is recommended for NEMA23s - up to about 15 amps for heavier applications. At higher current levels cooling becomes the biggest issue. See Cooling section.
-* Voltage can be from +12 VDC to +30 VDC. We recommend using a 24 volt supply for better motor performance. The motors are more snappy, have more torque at speed, and (ironically) run cooler than with a 12v supply. Also, many 24 volt supplies have an output adjustment potentiometer that lets you go up as high as 30v. _[We love the Meanwell NES-350-24 (24 VDC @ 14.6 Amps). About $50 on eBay or Amazon. See the 6 amp little brother for somewhat less. Flip the switch on the side of the supply for 115 volt operation]_
+* The power supply must have adequate current to drive the total number of motors in your setup. Most NEMA17's take 1-2 amps, NEMA23's take 2 amps or more. The stepper drivers can source up to 2.5 amps (with cooling). A 4.5 amp supply is sufficient for NEMA17s, where 6 or more is recommended for NEMA23s - up to about 15 amps for heavier applications. 
+* At higher current levels cooling becomes the biggest issue. See Cooling section.
+* Motor voltage can be from +12 VDC to +30 VDC. We recommend using a 24 volt supply for good motor performance. The motors are more snappy, have more torque at speed, and (ironically) run cooler than with a 12v supply. Also, many 24 volt supplies have an output adjustment potentiometer that lets you go up as high as 30v. _[We love the Meanwell NES-350-24 (24 VDC @ 14.6 Amps). About $50 on eBay or Amazon. See the 6 amp little brother for somewhat less. Flip the switch on the side of the supply for 115 volt operation]_
 
 **STEP 2: Verify voltage and polarity - twice**
 
@@ -49,7 +49,7 @@ The stepper connectors are wired to the Reprap standard. If you have motors alre
 ### Find the Coil Pairs
 The first thing you need to do is make sure you know which wires are connected to the same coil.
 
-Bipolar motors have 4 wires (2 pairs), Unipolar motors typically have 6 wires (2 pairs with a center tap). You probably have one of these two types as they are the most common wiring. Some other motors have 5, or 8, or whatever. 8 wire motors are usually wired as 2 sets of bipolar windings (i.e. essentially 2 bipolars wired together). 5 wire motors are usually in a "star" configuration that has a common ground and cannot be driven by most drivers (including grblshield).
+Bipolar motors have 4 wires (2 pairs), Unipolar motors typically have 6 wires (2 pairs with a center tap). You probably have one of these two types as they are the most common wiring. Some other motors have 5, or 8, or whatever. 8 wire motors are usually wired as 2 sets of bipolar windings (i.e. essentially 2 bipolars wired together). 5 wire motors are usually in a "star" configuration that has a common ground and cannot be driven by most drivers (including grblShield).
 
 You can find which wires are paired by using an ohmmeter. Most NEMA17 and NEMA23 motors will show a pair resistance of from about 2 to 20 ohms. Find which wire pairs show the resistance.
 
@@ -61,26 +61,22 @@ Wires are often color coded by convention. Common wire pairings are:
 
 Here's a shortcut to finding wire pairs for a bipolar (4 wire) motor.
 
-Spin your stepper motor with your fingers. Depending on the size / holding torque this could be easy or pretty hard. All you really want from this is to get a feel how the motor spins without any of the wires
-connected to each other. Now that you know how it "feels" (how hard it is to spin with your fingers) connect 2 wires together. Just pick 2. Try to spin the motor again. If it feels the same then more than likely 
-these are NOT connected to the same coil. Disconnect these wires. Connect one of the other wires to one of the first wire pairs you tried. Try to spin the motors again. This should be much harder. If this is so,
-you have found your wire pairs. Tape these 2 together (not wired but just taped to group them). Tape the remaining 2 wires together as well.
+Making sure none of the wire ends are touching, spin your stepper motor with your fingers. Depending on the size / holding torque this could be easy or pretty hard. All you really want from this is to get a feel how the motor spins without any of the wires connected to each other. Now that you know how it "feels" (how hard it is to spin with your fingers) connect 2 wires together. Just pick 2. Try to spin the motor again. If it feels the same then more than likely these are NOT connected to the same coil. Disconnect these wires. Connect one of the other wires to one of the first wire pairs you tried. Try to spin the motors again. This should be much harder. If this is so, you have found your wire pairs. 
 
 Some more useful information on wiring steppers can be found here: <http://reprap.org/wiki/Stepper_motor>;
 
 ### Connector Pinouts
-Each of the 4 motors has an 0.156 four pin header wired as:
--------- ----------------------
-  Signal            Pin
-  1         Coil A Positive (A1)
-  2         Coil A Negative (A2)
-  3         Coil B Positive (B1)
-  4         Coil B Negative (B2)
-  -------- ----------------------
+Each of the motors has a 4 terminal screw-down block wired as:
 
-Attach one pair to A1/A2 and the other pair to B1/B2. If the motor spin
-needs to be inverted you can do this in hardware by reversing one of the
-pairs (e.g. swap A1 with A2 and vice versa), or in software by using the
+	Pin | Motor Phase (Output) | Description
+	----|--------------------- |-------------
+	1 | A1 | Coil A Positive
+	2 | A2 | Coil A Negative
+	3 | B1 | Coil B Positive
+	4 | B2 | Coil B Negative
+
+
+Attach one pair to A1/A2 and the other pair to B1/B2. If the motor spin needs to be inverted you can do this in hardware by reversing one of the pairs (e.g. swap A1 with A2 and vice versa), or in software by using the
 polarity setting.
 
 Connect the motors to the grblShield, remembering Rule #3:
