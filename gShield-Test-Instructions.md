@@ -29,41 +29,34 @@ Setup is now complete.
 ### Instructions for Each gShield Board
 Run these steps for each board to be tested. Each DUT should take less than 1 minute to complete testing.
 
-![DUT](http://farm4.staticflickr.com/3783/9458735036_caa7efb156_b_d.jpg)
+#### Prepare the board for test
+
+* **STEP 1** Turn the power setting potentiometers (P1, P2, P3) to the 4:00 position as shown in the folliwing pictures:
+
+![POT1](http://farm6.staticflickr.com/5523/12121756836_998b0a6026_b.jpg)
+
+![POT2](http://farm8.staticflickr.com/7327/12121547194_8c51fa7744_b.jpg)
+
+* **STEP 2** Place a jumper on Motor3 as per the picture
+
+
+#### Run the test
+![DUT](http://farm8.staticflickr.com/7361/12121339533_87e5ae3d16_b.jpg)
 
 * **STEP 1** Turn off DUT POWER using switch on right side of test jig
-* **STEP 2** Fasten the DUT under test to top of tester. Make sure POGO pins make contact. Secure with two 4/40 standoffs though the mounting holes on the right-hand side of the DUT
-* **STEP 3** Connect the AVRISP programming header to DUT J10 (PDI) located in the upper left hand corner of the board. The red polarity marking should be towards the white dot labeled "PDI"
-* **STEP 4** Turn on DUT POWER power using switch on right side of test jig
+* **STEP 2** Plug the DUT into the tester. Make sure POGO pins make contact. You will need to hold down the DUT on the right hand side during test.
+* **STEP 3** Turn on DUT POWER power using switch on upper right side of tester
  1. Verify that the DUT blue LED D2 is lit 
-* **STEP 5** Press PROGRAM button on the BBB. Programming takes about 10 seconds, during which time the green LED inside the AVRISP should flash and the LED on the outside of the case should turn orange. If programming is successful the following should occur:
- 1. The AVRISP LED inside the case will turn solid green
- 1. The AVRISP LED on the case will turn from orange to green
- 1. The TinyG board will flash D6 RED LED about 10 times, then light 4 GREEN LEDS D9 - D12 in sequence
- 1. LED D7 (red) will be dimly lit
- 1. Green LEDs D9-D12 will turn off after about 2 seconds
- 1. If the above occurs the DUT is now programmed. If not, execute step 5R as in Alternate Steps
-* **STEP 6** Disconnect the AVRISP programming header from J10 PDI 
-* **STEP 7** Connect the USB from the laptop to the DUT. An installing message will appear in the lower left. Wait until it says "Your device is ready to use" before continuing.
-* **STEP 8** Click on the Options button (if not already open) and follow these steps
- 1. Click the "Re-Scan Serial Ports" button. There should be a COMx serial port named.
- 1. Click OK to exit the Options window
- 1. Click connect. Once connected there may be jibberish ASCII. This is OK.
- 1. In the input bar at the bottom of the terminal window type ? followed by Carriage Return [CR] and verify that a status report followed by the "tinyg [mm] ok> " prompt is presented. See **Sample Status Report**, below. You may have to enter ? more than once before getting a response.
-* **STEP 9** Type the following into the terminal window: **$test=1** followed by RETURN. (Once you have entered this command you can use the up arrow to "find" it and re-enter on subsequent tests). The motors should become active for about 60 seconds, during which the following should be verified.
- 1. Motor 1 turns clockwise at high speed for about 2 seconds, CCW for about 2 seconds and stops with the flag in the starting position (12:00). All four green LEDs D9, D10, D11, D12 should be lit and/or flashing during this and other motor movement operations. Also, the terminal should be displaying position information during motor movements.
+* **STEP 4** Watch the motors and make sure they complete this sequence:
+ 1. Motor 1 (top motor) turns clockwise at high speed for about 2 seconds, CCW for about 2 seconds and stops with the flag in the starting position (12:00). 
  1. Motor 2 does the same
  1. Motor 3 does the same
- 1. Motor 4 does the same
- 1. All four motors do the same simultaneously
- 1. All four motors turn clockwise at low speed for about 2 seconds, reverse for about 2 seconds and stop with the flags in the 12:00 starting positions
- 1. An LED sequence will follow, verifying operation of LEDs D5, D6 and D8. D7 should already be dimly lit after programming and throughout the test sequence.
- 1. A final short move on motor 1 indicates that the test sequence is complete (not all green LEDs will light)
-* **STEP 10** **Turn off DUT POWER** and wait until the blue power LED (D2) is completely off before proceeding to Step 11. A Windows "Serial Port Disconnected Error" is normal. Click OK to ignore. Ignore any other Windows errors that may occur at this point.
-* **STEP 11** Verify the blue power LED (D2) is completely off before removing DUT as so:
- 1. Disconnect USB cable
- 1. Unscrew the 2 hex standoffs
- 1. Remove the DUT
+ 1. All three motors do the same simultaneously
+ 1. All three motors turn clockwise at low speed for about 2 seconds, reverse for about 2 seconds and stop with the flags in the 12:00 starting positions
+* **STEP 5** **Turn off DUT POWER** and wait until the blue power LED (D2) is completely off before proceeding to Step 6. 
+* **STEP 6** Verify the blue power LED (D2) is completely off before removing DUT from the tester.
+
+If you need to restart the motor sequnce press the RESET button located on the lower right side of the tester.
 
 You can now go back to Step 1 for the next DUT board.
 
