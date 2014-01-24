@@ -20,14 +20,14 @@ These steps only need to be completed once at the start of a test run.
  1. Verify there is an Arduino UNO mounted on the tester
  1. Verify there is an AC power adapter connected to the tester
 * **SETUP STEP 2** Connect three stepper motors to the tester as per the picture
-* **SETUP STEP 3** Turn off DUT POWER using switch on upper right side of tester and connect the AC power cord
-* **SETUP STEP 4** Turn on DUT POWER and verify that the blue LED on the tester is lit. Turn off DUT POWER.
-* **SETUP STEP 5** Align motor flags so they all point in the same direction - e.g. the 12:00 position. 
+* **SETUP STEP 3** Align motor flags so they all point in the same direction - e.g. the 12:00 position. 
+* **SETUP STEP 4** Turn off DUT POWER using switch on upper right side of tester and connect the AC power cord
+* **SETUP STEP 5** Turn on DUT POWER and verify that the blue LED on the tester is lit. Turn off DUT POWER.
 
 Setup is now complete.
 
-### Instructions for Each TinyGv8 Board
-Run these steps for each board to be programmed and tested. Each DUT should take between 2 and 3 minutes to complete.
+### Instructions for Each gShield Board
+Run these steps for each board to be tested. Each DUT should take less than 1 minute to complete testing.
 
 ![DUT](http://farm4.staticflickr.com/3783/9458735036_caa7efb156_b_d.jpg)
 
