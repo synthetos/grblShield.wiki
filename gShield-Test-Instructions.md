@@ -58,4 +58,4 @@ Run these steps for each board to be tested. Each DUT should take less than 1 mi
 
 If you need to restart the motor sequnce press the RESET button located on the lower right side of the tester.
 
-You can now go back to Step 1 for the next DUT board.
+You can now prepare and test the next DUT board.
