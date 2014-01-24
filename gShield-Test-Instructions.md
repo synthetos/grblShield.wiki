@@ -39,8 +39,11 @@ Run these steps for each board to be tested. Each DUT should take less than 1 mi
 
 * **STEP 2** Place a jumper on Motor3 as per the picture
 
+![JUMPER](http://farm8.staticflickr.com/7327/12121547194_8c51fa7744_b.jpg)
+
 
 #### Run the test
+
 ![DUT](http://farm8.staticflickr.com/7361/12121339533_87e5ae3d16_b.jpg)
 
 * **STEP 1** Turn off DUT POWER using switch on right side of test jig
