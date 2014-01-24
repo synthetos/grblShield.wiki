@@ -62,30 +62,3 @@ Run these steps for each board to be tested. Each DUT should take less than 1 mi
 If you need to restart the motor sequnce press the RESET button located on the lower right side of the tester.
 
 You can now go back to Step 1 for the next DUT board.
-
-####Sample Status Report
-<pre>
-Line number:         0
-X position:          0.000 mm
-Y position:          0.000 mm
-Z position:          0.000 mm
-A position:          0.000 deg
-Feed rate:           0.000 mm/min
-Velocity:            0.000 mm/min
-Units:               G21 - millimeter mode
-Coordinate system:   G54 - coordinate system 1
-Distance mode:       G90 - absolute distance mode
-Feed rate mode:      G94 - units-per-minute mode (i.e. feedrate mode)
-Motion mode:         G0  - linear traverse (seek)
-Machine state:       Ready
-tinyg [mm] ok> 
-tinyg [mm] ok> 
-</pre>
-
-#### Alternate Steps
-
-* **STEP 5R** Recover the BBB programmer by performing the following steps
- 1. Verify the BBB has power applied. Verify the blue PWR LED next to the barrel connector should is lit
- 1. Press the RESET button located at the left of the BBB. Wait 30-40 seconds. The right-most indicator light should light solid. The other 3 indicator LEDs should be off
- 1. Verify the USB cable is properly connected between the BBB and the AVRISP. The USB A goes into the rear of the BBB. The USB B goes to the AVRISP
- 1. Verify the green LED inside the AVRISP is lit solid. The LED on the AVRISP surface may be red or some other color
