@@ -6,7 +6,7 @@ The following shorthand is used in these instructions:
 	DUT | Device Under Test. They gShield board that is being programmed and tested
 	TESTER | The green board with the single inline connecters, 18 pogo pins, and the wired motor and power connectors
 	DUT POWER | The switch that supplies power to the DUT is located on the upper right hand side of the tester board
-
+	ARDUINO | An Arduino UNO is seated on the left hand side of the tester. It is pre-loaded with the test sequence and should run the test sequence whenever the DUT POWER is applied, or the RESET button is pressed
 
 ## Test Instructions
 ### Setup Test Rig 
@@ -16,21 +16,15 @@ These steps only need to be completed once at the start of a test run.
 ![Tester](http://farm4.staticflickr.com/3674/12121430114_7205fb38bc_b.jpg)
 
 * **SETUP STEP 1** Inspect the test rig and verify against the picture above
- 1. Verify there is one BBB board on the test rig
- 1. Verify there is one TESTER board with 18 serrated head pogo pins loaded into the pogo sockets
- 1. Verify there is an Atmel AVRISP programmer plugged into the USB jack in the rear of the BBB
- 1. Verify that you have at least two 1 inch 4/40 hex standoffs available to secure the DUT to the tester
-* **SETUP STEP 2** Turn off DUT POWER using switch on right side of test jig and connect the AC power cord
-* **SETUP STEP 3** Plug in 5v wall unit and apply power to BBB board via the barrel jack located on the front, right side. The blue PWR LED next to the barrel connector should be lit.
-* **SETUP STEP 4** Hit reset on the BBB. Reset will take 30-40 seconds to complete. After a brief pause the 4 indicator lights should flash. Reset is complete when the right-most blue indicator LED (of the 4) is lit and the other three are not lit.
- 1. Verify the green LED inside the AVRISP is lit (not flashing). This verifies USB connection between the BBB and the AVRISP.
-* **SETUP STEP 5** Align motor flags so they all point vertically - i.e. the 12:00 position. Note: Do not attempt to position flags if green lights are lit on a DUT, as they are locked.
-* **SETUP STEP 6** Setup the laptop for testing using these steps:
- 1. Turn on laptop power using the power button at the top left 
- 1. Once the computer has booted (Windows started) click on the CoolTerm icon to start CoolTerm. Ignore the warning that there are no serial ports. There will be once you connect a DUT to the USB (later). Click OK to ignore (Perhaps twice).
- 1. Connect a USB cable to the laptop (not the DUT, yet)
+ 1. Verify there is one TESTER board with 18 cup head pogo pins
+ 1. Verify there is an Arduino UNO mounted on the tester
+ 1. Verify there is an AC power adapter connected to the tester
+* **SETUP STEP 2** Connect three stepper motors to the tester as per the picture
+* **SETUP STEP 3** Turn off DUT POWER using switch on upper right side of tester and connect the AC power cord
+* **SETUP STEP 4** Turn on DUT POWER and verify that the blue LED on the tester is lit. Turn off DUT POWER.
+* **SETUP STEP 5** Align motor flags so they all point in the same direction - e.g. the 12:00 position. 
 
-Setup is now complete. CoolTerm will be used for every DUT tested.
+Setup is now complete.
 
 ### Instructions for Each TinyGv8 Board
 Run these steps for each board to be programmed and tested. Each DUT should take between 2 and 3 minutes to complete.
