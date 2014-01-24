@@ -43,7 +43,7 @@ Run these steps for each board to be tested. Each DUT should take less than 1 mi
 
 ![DUT](http://farm8.staticflickr.com/7361/12121339533_87e5ae3d16_b.jpg)
 
-* **STEP 1** Turn off DUT POWER using switch on right side of test jig
+* **STEP 1** Turn off DUT POWER using switch on upper right side of tester
 * **STEP 2** Plug the DUT into the tester. Make sure POGO pins make contact. You will need to hold down the DUT on the right hand side during test.
 * **STEP 3** Turn on DUT POWER power using switch on upper right side of tester
  1. Verify that the DUT blue LED D2 is lit 
