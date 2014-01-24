@@ -3,25 +3,17 @@ The following shorthand is used in these instructions:
 
 	Term | Description
 	-----|--------------
-	DUT | Device Under Test. They TinyGv8 board that is being programmed and tested
-	BBB | Beaglebone Black. The single-board computer located on the left of the test rig. See details below
-	AVRISP | The blue Atmel programmer connected to the BBB. It has a USB connector and a programming header
-	TESTER | The large blue board with four mounting standoffs, 18 pogo pins, and the wired motor and power connectors
-	DUT POWER | The switch that supplies power to the DUT is located on the right hand side of the test rig
+	DUT | Device Under Test. They gShield board that is being programmed and tested
+	TESTER | The green board with the single inline connecters, 18 pogo pins, and the wired motor and power connectors
+	DUT POWER | The switch that supplies power to the DUT is located on the upper right hand side of the tester board
 
 
-**BeagleBone Black (BBB) Details**
-* The BBB is connected to 5v power via the wall power supply and the barrel jack on the front right corner of the BBB. Unlike DUT POWER which is cycled for each board, the BBB power remains on for the entire test run.
-* The BBB has 4 indicator lights located on the left front of the board. These are used as status indicators.
-* The BBB reset button is the small button at the left front labeled RESET and S1. It is located to the left of the indicator LEDs and directly below the mounting nut. 
-* When the BB is reset it takes 30 - 40 seconds to boot and become available. During this time the 4 indicator lights blink. When reset is complete the right-most indicator light should be ON and the other three OFF.
-
-## Program and Test Instructions Using Laptop Based Tester
+## Test Instructions
 ### Setup Test Rig 
 
 These steps only need to be completed once at the start of a test run. 
 
-![Tester](http://farm6.staticflickr.com/5329/9458736352_65e87354f9_b_d.jpg)
+![Tester](http://farm4.staticflickr.com/3674/12121430114_7205fb38bc_b.jpg)
 
 * **SETUP STEP 1** Inspect the test rig and verify against the picture above
  1. Verify there is one BBB board on the test rig
