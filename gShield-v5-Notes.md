@@ -28,6 +28,6 @@ Most applications will not use this position. But it's available because it is a
 ### 5 Volt Power (Right Position)
 If you have an R2 Arduino or a clone that does not provide IOREF you will need to move the jumper from the left position to this right-most position - i.e. the position right next to the J5 / J6 markings. You will need to un-solder or cut the factory jumper and install a new jumper into the right hand position. 
 
-If your Arduino looks like this, then you want to move the jumper to the 5v position:
+If your Arduino looks like this, then you want to move the jumper to the 5v position. It's perfectly fine for the extra 2 pins to be outside the Arduino connector as they are not used if you are running the 5v jumper position.
 
 ![Arduino R2 example](http://farm8.staticflickr.com/7368/12236132614_b9aeffa8b6_b.jpg)
