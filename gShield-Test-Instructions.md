@@ -18,14 +18,19 @@ These steps only need to be completed once at the start of a test run.
 
 ![Tester](http://farm4.staticflickr.com/3674/12121430114_7205fb38bc_b.jpg)
 
+The above picture is outdated. The new test rig differes in the following ways:
+* The power supply has been replaced with a bench power supply with ammeter and volt meter. The supply is rated 0 to 30 volts, 0 to 3 amps
+* The NEMA17 motors pictured have been rep[laced with larger NEMA23 motors.
+* A new Arduino with a revised test procedure has been provided. Please remove the Arduino from the tester, label as "Test Revision 1". and set aside. Please replace the Arduino with the Arduino containing the new test program.
+
 * **SETUP STEP 1** Inspect the test rig and verify against the picture above
  1. Verify there is one TESTER board with 18 cup head pogo pins
- 1. Verify there is an Arduino UNO mounted on the tester
- 1. Verify there is an AC power adapter connected to the tester
-* **SETUP STEP 2** Connect three stepper motors to the tester as per the picture
-* **SETUP STEP 3** Align motor flags so they all point in the same direction - e.g. the 12:00 position. 
-* **SETUP STEP 4** Turn off DUT POWER using switch on upper right side of tester and connect the AC power cord
-* **SETUP STEP 5** Turn on DUT POWER and verify that the blue LED on the tester is lit. Turn off DUT POWER.
+ 1. Verify the is an Arduino UNO mounted on the tester with the revised test program
+* **Setup Step 2** Connect the bench power supply to the tester. The black terminal (negative) connects to the GND of the tester. The red terminal (positive) connects to the +Vmot terminal of the tester. 
+* **SETUP STEP 3** Connect three stepper motors to the tester as per the picture
+* **SETUP STEP 4** Align motor flags so they all point in the same direction - e.g. the 12:00 position. 
+* **SETUP STEP 5** Turn off DUT POWER using switch on upper right side of tester and connect the AC power cord
+* **SETUP STEP 6** Turn on DUT POWER and verify that the blue LED on the tester is lit. Turn off DUT POWER.
 
 Setup is now complete.
 
