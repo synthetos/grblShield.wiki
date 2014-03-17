@@ -26,6 +26,8 @@ The new test rig differs in the following ways:
 * The NEMA17 motors pictured have been replaced with larger NEMA23 motors
 * A new Arduino with a revised test procedure has been provided. Please remove the Arduino from the tester, label as "Test Revision 1". and set aside. Please replace the Arduino with the Arduino containing the new test program.
 
+####Setup Steps
+
 * **SETUP STEP 1** Inspect the test rig and verify against the picture above
  1. Verify there is one TESTER board with 18 cup head pogo pins
  1. Verify the is an Arduino UNO mounted on the tester with the revised test program
