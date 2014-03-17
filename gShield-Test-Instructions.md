@@ -16,7 +16,7 @@ The following shorthand is used in these instructions:
 
 These steps only need to be completed once at the start of a test run. 
 
-**This picture is outdated**
+**NOTE: This picture is outdated**
 
 ![Tester](http://farm4.staticflickr.com/3674/12121430114_7205fb38bc_b.jpg)
 
