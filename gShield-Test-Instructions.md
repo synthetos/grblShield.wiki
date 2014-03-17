@@ -6,7 +6,7 @@ The following shorthand is used in these instructions:
 
 	Term | Description
 	-----|--------------
-	DUT | Device Under Test. They gShield board that is being programmed and tested
+	DUT | Device Under Test. They gShield board that is being tested
 	TESTER | The green board with the single inline connecters, 18 pogo pins, and the wired motor and power connectors
 	DUT POWER | The switch that supplies power to the DUT is located on the upper right hand side of the tester board
 	ARDUINO | An Arduino UNO is seated on the left hand side of the tester. It is pre-loaded with the test sequence and should run the test sequence whenever the DUT POWER is applied, or the RESET button is pressed
