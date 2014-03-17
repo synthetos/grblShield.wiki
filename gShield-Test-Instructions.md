@@ -24,7 +24,7 @@ The new test rig differs in the following ways:
 
 * The power supply has been replaced with a bench power supply with ammeter and volt meter. The supply is rated 0 to 30 volts, 0 to 3 amps
 * The NEMA17 motors pictured have been replaced with larger NEMA23 motors
-* A new Arduino with a revised test procedure has been provided. Please remove the Arduino from the tester, label as "Test Revision 1". and set aside. Please replace the Arduino with the Arduino containing the new test program.
+* A new Arduino with a revised test procedure has been provided. Please remove the old Arduino from the tester, label as "Test Revision 1". and set aside. Please replace the Arduino with the Arduino containing the new test program.
 
 ####Setup Steps
 
