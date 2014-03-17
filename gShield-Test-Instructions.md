@@ -1,5 +1,5 @@
 #Instructions Revised March 17, 2014
-Please note - these instructions have been revised. Some of the pictures are outdated. The text however, is accurate for the newer test procedure.
+Please note - these instructions have been revised. One of the pictures is outdated. The other pictures and the text however, is accurate for the newer test procedure.
 
 ## Background and Shorthand
 The following shorthand is used in these instructions:
