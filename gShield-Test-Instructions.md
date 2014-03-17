@@ -50,7 +50,7 @@ Run these steps for each board to be tested. Each DUT should take less than 1 mi
 <br>
 <br>
 
-* **STEP 2** Place a jumper on Motor3 as per the pictures below. The test now relies on this jumper position.
+* **STEP 2** Place a jumper on Motor3 as per the picture below. The test now relies on this jumper position.
 
 ![JUMPER](http://farm4.staticflickr.com/3683/13223649783_7601f3aeb0_b.jpg)
 
