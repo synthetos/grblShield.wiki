@@ -56,19 +56,16 @@ Run these steps for each board to be tested. Each DUT should take less than 1 mi
 
 ![DUT](http://farm8.staticflickr.com/7361/12121339533_87e5ae3d16_b.jpg)
 
-* **STEP 1** Turn off DUT POWER using switch on upper right side of tester
+* **STEP 1** Turn off DUT POWER using switch on upper right side of tester or using the power button on the bench supply.
 * **STEP 2** Plug the DUT into the tester. Make sure POGO pins make contact. You will need to hold down the DUT on the right hand side during test.
-* **STEP 3** Turn on DUT POWER power using switch on upper right side of tester
+* **STEP 3** Turn on DUT POWER power using switch on upper right side of tester or the power button on the bench supply.
  1. Verify that the DUT blue LED D2 is lit 
-* **STEP 4** Watch the motors and make sure they complete this sequence:
- 1. Motor 1 (top motor) turns clockwise at high speed for about 2 seconds, CCW for about 2 seconds and stops with the flag in the starting position (12:00). 
- 1. Motor 2 does the same
- 1. Motor 3 does the same
- 1. All three motors do the same simultaneously
- 1. All three motors turn clockwise at low speed for about 2 seconds, reverse for about 2 seconds and stop with the flags in the 12:00 starting positions
+* **STEP 4** Examine the motor movement sequences:
+ 1. Motor 1 (X axis, top motor) and motor 2 (Y axis, middle motor) turn clockwise at medium high speed for about 2-3 seconds, then CCW for about 2-3 seconds then stop with the flag in the starting position (12:00). During this time the current reading on the ammeter of the power supply should read about 350 to 400 milliamps, and should not exceed 500 milliamps. 
+ 1. Motor 3 (Z axis, bottom motor) will turn CW at higher speed for about 2-3 seconds, then CCW for about 2-3 seconds then stop with the flag in the starting position (12:00). During this time the current reading on the ammeter of the power supply should read about 500 to 600 milliamps, and should not exceed 700 milliamps.
 * **STEP 5** **Turn off DUT POWER** and wait until the blue power LED (D2) is completely off before proceeding to Step 6. 
 * **STEP 6** Verify the blue power LED (D2) is completely off before removing DUT from the tester.
 
-If you need to restart the motor sequnce press the RESET button located on the lower right side of the tester.
+If you need to restart the motor sequence press the RESET button located on the lower right side of the tester.
 
 You can now prepare and test the next DUT board.
