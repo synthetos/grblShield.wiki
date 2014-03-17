@@ -43,11 +43,13 @@ Run these steps for each board to be tested. Each DUT should take less than 1 mi
 #### Prepare the board for test
 
 * **STEP 1** Turn the power setting potentiometers (P1, P2, P3) to the 4:00 position as shown in the following pictures
-* **STEP 2** Place a jumper on Motor3 as per the pictures below. The jumper does not connect anything and does not affect the test, it's just needed to be placed before for final packaging.
 
 ![POT1](http://farm6.staticflickr.com/5523/12121756836_998b0a6026_b.jpg)
 <br>
 <br>
+
+* **STEP 2** Place a jumper on Motor3 as per the pictures below. The jumper does not connect anything and does not affect the test, it's just needed to be placed before for final packaging.
+
 ![JUMPER](http://farm4.staticflickr.com/3683/13223649783_7601f3aeb0_b.jpg)
 
 #### Run the test
