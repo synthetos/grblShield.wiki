@@ -23,16 +23,16 @@ These steps only need to be completed once at the start of a test run.
 The new test rig differs in the following ways:
 
 * The power supply has been replaced with a bench power supply with ammeter and volt meter. The supply is rated 0 to 30 volts, 0 to 3 amps
-* The NEMA17 motors pictured have been rep[laced with larger NEMA23 motors.
+* The NEMA17 motors pictured have been replaced with larger NEMA23 motors
 * A new Arduino with a revised test procedure has been provided. Please remove the Arduino from the tester, label as "Test Revision 1". and set aside. Please replace the Arduino with the Arduino containing the new test program.
 
 * **SETUP STEP 1** Inspect the test rig and verify against the picture above
  1. Verify there is one TESTER board with 18 cup head pogo pins
  1. Verify the is an Arduino UNO mounted on the tester with the revised test program
-* **Setup Step 2** Connect the bench power supply to the tester. The black terminal (negative) connects to the GND of the tester. The red terminal (positive) connects to the +Vmot terminal of the tester. 
-* **SETUP STEP 3** Connect three stepper motors to the tester as per the picture
+* **Setup Step 2** Before connecting the bench supply to the tester turn on the bench power supply. Set the voltage to 24 volts. Turn off power. Connect the bench power supply to the tester. The black terminal (negative) connects to the GND of the tester. The red terminal (positive) connects to the +24v terminal of the tester. 
+* **SETUP STEP 3** Connect three stepper motors to the tester as per the picture - use the quick connects on the motors (in the absence of quick connects connect the motors to the terminal blocks with wiring sequence green/red/yellow/blue. Either left-to-right or right-to-left is OK as long as the sequence is followed). 
 * **SETUP STEP 4** Align motor flags so they all point in the same direction - e.g. the 12:00 position. 
-* **SETUP STEP 5** Turn off DUT POWER using switch on upper right side of tester and connect the AC power cord
+* **SETUP STEP 5** Turn off DUT POWER using switch on upper right side of tester. Turn on the bench supply.
 * **SETUP STEP 6** Turn on DUT POWER and verify that the blue LED on the tester is lit. Turn off DUT POWER.
 
 Setup is now complete.
