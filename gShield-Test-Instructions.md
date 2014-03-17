@@ -16,12 +16,15 @@ The following shorthand is used in these instructions:
 
 These steps only need to be completed once at the start of a test run. 
 
-![Tester](http://farm4.staticflickr.com/3674/12121430114_7205fb38bc_b.jpg)
+** This picture is outdated. The new test rig differs in the following ways:
 
-The above picture is outdated. The new test rig differes in the following ways:
 * The power supply has been replaced with a bench power supply with ammeter and volt meter. The supply is rated 0 to 30 volts, 0 to 3 amps
 * The NEMA17 motors pictured have been rep[laced with larger NEMA23 motors.
 * A new Arduino with a revised test procedure has been provided. Please remove the Arduino from the tester, label as "Test Revision 1". and set aside. Please replace the Arduino with the Arduino containing the new test program.
+
+**
+
+![Tester](http://farm4.staticflickr.com/3674/12121430114_7205fb38bc_b.jpg)
 
 * **SETUP STEP 1** Inspect the test rig and verify against the picture above
  1. Verify there is one TESTER board with 18 cup head pogo pins
