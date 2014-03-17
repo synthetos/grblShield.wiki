@@ -32,7 +32,7 @@ The new test rig differs in the following ways:
  1. Verify there is one TESTER board with 18 cup head pogo pins
  1. Verify the is an Arduino UNO mounted on the tester with the revised test program
 * **Setup Step 2** Before connecting the bench supply to the tester turn on the bench power supply. Set the voltage to 24 volts. Turn off power. Connect the bench power supply to the tester. The black terminal (negative) connects to the GND of the tester. The red terminal (positive) connects to the +24v terminal of the tester. 
-* **SETUP STEP 3** Connect three stepper motors to the tester as per the picture - use the quick connects on the motors (in the absence of quick connects connect the motors to the terminal blocks with wiring sequence green/red/yellow/blue. Either left-to-right or right-to-left is OK as long as the sequence is followed). 
+* **SETUP STEP 3** Connect three stepper motors to the tester as per the picture - use the quick connects on the motors. (If quick connects are not provided connect the motors to the terminal blocks with wiring sequence green/red/yellow/blue. Either left-to-right or right-to-left is OK as long as the sequence is followed). 
 * **SETUP STEP 4** Align motor flags so they all point in the same direction - e.g. the 12:00 position. 
 * **SETUP STEP 5** Turn off DUT POWER using switch on upper right side of tester. Turn on the bench supply.
 * **SETUP STEP 6** Turn on DUT POWER and verify that the blue LED on the tester is lit. Turn off DUT POWER.
