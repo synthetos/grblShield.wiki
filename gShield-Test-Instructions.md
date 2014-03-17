@@ -48,7 +48,7 @@ Run these steps for each board to be tested. Each DUT should take less than 1 mi
 ![POT1](http://farm6.staticflickr.com/5523/12121756836_998b0a6026_b.jpg)
 <br>
 <br>
-![JUMPER](http://farm8.staticflickr.com/7327/12121547194_8c51fa7744_b.jpg)
+![JUMPER](http://farm4.staticflickr.com/3683/13223649783_7601f3aeb0_b.jpg)
 
 #### Run the test
 
