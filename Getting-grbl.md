@@ -15,14 +15,12 @@ Grbl does not work on the old atmega168-based Arduinos, the Arduino Megas, or th
 * Any Arduino using an&nbsp;atmega168 chip - not enough room of the current grbl loads
 
 ## Getting grbl
-We recommend the following methods for obtaining/programming a grbl onto the Arduino hardware. While ther are other ways to flash grbl onto an Arduino, these are the ONLY methods that we have found that work reliably enough to actually support. Any questions about other methods will be referred back to this list. 
+Please refer to the grbl wiki for flashing grbl onto an Arduino - [Flashing grbl onto an Arduino](https://github.com/grbl/grbl/wiki/Flashing-Grbl-to-an-Arduino)
 
+We also offer pre-loaded options.
 * Purchase a Pre-Loaded Arduino Uno with the lastest version of grbl loaded. 
 * Purchase a Pre-Loaded ATmega328p chip with the lastest verison of the grbl firmware. 
 * Use AVR Studio 4 with an external AVR Programmer to flash grbl onto your Arduino. &nbsp;
-
-Each of these methods have their advantages / dis-advantages as described below. &nbsp;If none of the methods appeal to you to load grbl onto your Arduino you can see [Contraptor's loading grbl instructions.](http://www.contraptor.org/grbl-gcode-interpreter here) However this is unsupported and will not be responded to if posted in the forums.
-<br>
 
 ### Method 1 - Purchase a Pre-Loaded Arduino from Synthetos.com
 This is the easiest method to get your grblShield up and running out of box. Synthetos recommends this method for users that are new to microcontroller development, the Arduino world in general or just what something to work without any problems.
