@@ -60,7 +60,7 @@ Run these steps for each board to be tested. Each DUT should take less than 1 mi
 
 * **STEP 1** Turn off DUT POWER using the power button on the bench supply.
 * **STEP 2** Plug the DUT into the tester. Make sure POGO pins make contact. You will need to hold down the DUT on the right hand side during test.
-* **STEP 3** Turn on DUT POWER power using switch on upper right side of tester or the power button on the bench supply.
+* **STEP 3** Turn on DUT POWER power using the power button on the bench supply.
  1. Verify that the DUT blue LED D2 is lit 
 * **STEP 4** Examine the motor movement sequences:
  1. Motor 1 (X axis, top motor) and motor 2 (Y axis, middle motor) turn clockwise at medium high speed for about 2-3 seconds, then CCW for about 2-3 seconds then stop with the flags in the starting position (12:00). Movement should be steady and not erratic, and should not "stutter" in any way. During movement the current reading on the ammeter of the power supply should read about 350 to 400 milliamps, and should not exceed 500 milliamps (which indicates excessive current draw and a board failure). During this time all green lights should light. Failure to light or a delayed light indicates a board failure.
