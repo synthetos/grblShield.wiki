@@ -1,4 +1,4 @@
-#Instructions Revised March 17, 2014
+##Instructions Revised June 2, 2014
 Please note - these instructions have been revised. One of the pictures is outdated. The other pictures and the text however, is accurate for the newer test procedure.
 
 ## Background and Shorthand
