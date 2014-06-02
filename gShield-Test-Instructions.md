@@ -44,7 +44,7 @@ Run these steps for each board to be tested. Each DUT should take less than 1 mi
 
 #### Prepare the board for test
 
-* **STEP 1** Turn the power setting potentiometers (P1, P2, P3) to the 4:00 position as shown in the following pictures. Try to set them accurately to the mark as in the picture. This will affect the current readings in the next part of the test.
+* **STEP 1** Turn the power setting potentiometers (P1, P2, P3) to the 4:00 position as shown in the following pictures. Try to set them accurately to the mark as in the picture. This will affect the current readings in the next part of the test. The board should ship with these potentiometers in this position. Do not move them once the test is complete. 
 
 ![POT1](http://farm6.staticflickr.com/5523/12121756836_998b0a6026_b.jpg)
 <br>
