@@ -20,7 +20,7 @@ The power jumper is the J11 (2x3) jumper right under the Z axis motor connector.
 
 On the v5b revision boards the Left Position power jumper is actually a trace on the board as in the picture below. If you need to remove it cut the trace with a sharp knife.
 
-![gShield v5b power section](https://www.flickr.com/photos/rileyporter/16095362814/sizes/c/)
+![gShield v5b power section](https://farm9.staticflickr.com/8653/16095362814_0629aa7911_b.jpg)
 
 ### IOREF Power (Left Position, as shown)
 Boards are shipped with a jumper soldered in the IOREF position. In this position logic power is provided from the IOREF pin of the Arduino. This is what you want if the Arduino has an R3 pinout. IOREF will provide 5 volts to the gShield if you plug it onto an Uno, and 3.3v if you plug it onto a Due.
