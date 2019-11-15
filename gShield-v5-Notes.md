@@ -4,7 +4,7 @@ There are almost no differences between the v4 and v5 gShield. The v5 provides s
 ## v5 Logic Power Jumper Options
 The v5 is compatible with R3 Unos and other R3 Arduinos, including the Arduino Due. Most Arduinos shipped in the last year or so are R3s, and look something like this:
 
-![Arduino R3 Pinout](http://www.adafruit.com/adablog/wp-content/uploads/2012/05/ArduinoUno_R3_Pinouts_600.png)
+![Arduino R3 Pinout](https://raw.githubusercontent.com/wiki/synthetos/grblShield/images/ArduinoUno_R3_Pinouts_600.png)
 
 You can tell if your Arduino has an R3 pinout if the power connector (bottom left) has 8 pins. If this is true you don't need to change anything. (Please note, some clones - such as the Seeeduino 2.x - also have 8 position connectors but are not R3 pinout and do not provide the IOREF signal on the additional pins. The Seeeduino 3x's are R3 pinout. Please see the 5v power section, below.)
 
